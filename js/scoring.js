@@ -1,8 +1,8 @@
 // Puntaje por ronda (máx. 5000, como en los juegos de adivinar lugares).
 // La tolerancia crece con la antigüedad del evento: errarle por 20 años a algo de
 // hace 4000 años es mucho más perdonable que errarle por 20 años a algo de 1990.
-import { CONFIG } from "./config.js?v=20261218b";
-import { eventTime, eventPrecision } from "./time.js?v=20261218b";
+import { CONFIG } from "./config.js?v=20261218c";
+import { eventTime, eventPrecision } from "./time.js?v=20261218c";
 
 export const MAX_ROUND_SCORE = 5000;
 

@@ -1,12 +1,12 @@
 // Línea de tiempo con zoom y arrastre, dibujada en <canvas>.
 // Tiempo en años astronómicos (ver time.js). Escala: ppy = píxeles por año.
-import { CONFIG, ERAS } from "./config.js?v=20261218b";
-import { formatYear, formatT, MONTHS } from "./time.js?v=20261218b";
-import { sound } from "./audio.js?v=20261218b";
+import { CONFIG, ERAS } from "./config.js?v=20261218c";
+import { formatYear, formatT, MONTHS } from "./time.js?v=20261218c";
+import { sound } from "./audio.js?v=20261218c";
 
 const STEPS = [1000, 500, 100, 50, 10, 5, 1, 1 / 12];
 const MAX_PPY = 3200; // ≈ 265 px por mes
-const LABEL_MIN_PX = 74;
+const LABEL_MIN_PX = 60;
 const EDGE_PAD = 44; // margen (px) a cada lado en la vista completa, para que se lean las etiquetas de los extremos (ej. 2000)
 const MINOR_MIN_PX = 9;
 // Colores por defecto; se pisan con variables CSS (--tl-*) en el <canvas> para poder cambiar el estilo sin tocar JS.
@@ -449,7 +449,7 @@ export class Timeline {
     // Escala actual, como marca de agua
     {
       const { major: mj } = this._steps();
-      const name = mj >= 500 ? "Milenios" : mj >= 50 ? "Siglos" : mj >= 5 ? "Décadas" : mj >= 1 ? "Años" : "Meses";
+      const name = mj >= 1000 ? "Milenios" : mj >= 50 ? "Siglos" : mj >= 5 ? "Décadas" : mj >= 1 ? "Años" : "Meses";
       ctx.font = `italic 600 22px ${C.display}`;
       ctx.fillStyle = C.inkFaint;
       ctx.textAlign = "left";
