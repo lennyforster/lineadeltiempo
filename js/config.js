@@ -3,6 +3,8 @@ export const CONFIG = {
   // Rango de la línea de tiempo (años astronómicos: -2999 = 3000 a.C.).
   timelineStart: -3199, // un poco antes de 3000 a.C. para tener margen visual
   timelineEnd: new Date().getUTCFullYear() + 3,
+  // Vista inicial de cada ronda: desde acá hasta hoy (lo anterior se alcanza con zoom o arrastrando).
+  homeStart: 1000,
   presentYear: new Date().getUTCFullYear() + new Date().getUTCMonth() / 12,
   roundsPerGame: 5,
   eventsUrl: "data/events.json",

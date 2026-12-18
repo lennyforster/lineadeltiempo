@@ -7,6 +7,7 @@ import { sound } from "./audio.js";
 const STEPS = [1000, 500, 100, 50, 10, 5, 1, 1 / 12];
 const MAX_PPY = 3200; // ≈ 265 px por mes
 const LABEL_MIN_PX = 74;
+const EDGE_PAD = 44; // margen (px) a cada lado en la vista completa, para que se lean las etiquetas de los extremos (ej. 2000)
 const MINOR_MIN_PX = 9;
 // Colores por defecto; se pisan con variables CSS (--tl-*) en el <canvas> para poder cambiar el estilo sin tocar JS.
 const COLORS = {
@@ -55,6 +56,8 @@ export class Timeline {
     this._lastZoomBucket = null;
     this._lastLevel = null;
     this.insets = { top: 0, bottom: 0 };
+    this.home = null;
+    this.lastMouseX = null; // rango [a, b] de la vista inicial (null = todo)
     this.theme = readTheme(canvas);
 
     this._resize = this._resize.bind(this);
@@ -71,6 +74,10 @@ export class Timeline {
     this.insets = { top, bottom };
     this.requestDraw();
   }
+  /** Vuelve a medir el lienzo (por ejemplo, al mostrar la pantalla de juego). */
+  refresh() {
+    this._resize();
+  }
   refreshTheme() {
     this.theme = readTheme(this.canvas);
     this.requestDraw();
@@ -81,7 +88,22 @@ export class Timeline {
     this.answer = null;
     this.answerSpan = null;
     this.locked = false;
-    this._setView((this.start + this.end) / 2, this.minPpy, animated);
+    const [a, b] = this._homeRange();
+    this._setView((a + b) / 2, Math.max(1, this.w - 2 * EDGE_PAD) / (b - a), animated);
+  }
+
+  /** Rango que muestra la vista inicial de cada ronda. Se puede ir más atrás con zoom o arrastrando. */
+  setHome(a, b) {
+    this.home = a === null ? null : [Math.max(this.start, a), Math.min(this.end, b)];
+  }
+
+  /** Muestra toda la línea, de 3000 a.C. a hoy. */
+  showAll() {
+    this._setView((this.start + this.end) / 2, this.minPpy, true, 500);
+  }
+
+  _homeRange() {
+    return this.home && this.home[1] - this.home[0] > 1 ? this.home : [this.start, this.end];
   }
 
   setGuess(t) {
@@ -111,8 +133,14 @@ export class Timeline {
     this._afterViewChange();
   }
 
+  /** Zoom animado (botones y teclado), anclado donde estuvo el mouse por última vez, o en tu marca. */
   zoomAnimated(factor) {
+    let x = this.lastMouseX;
+    if (x == null && this.guess !== null) x = this.tToX(this.guess);
+    if (x == null || x < 0 || x > this.w) x = this.w / 2;
+    const t = this.xToT(x);
     this._setView(this.center, this._clampPpy(this.ppy * factor), true, 260);
+    if (this.anim) this.anim.anchor = { x, t };
   }
 
   panBy(px) {
@@ -123,7 +151,7 @@ export class Timeline {
   }
 
   get minPpy() {
-    return this.w / (this.end - this.start);
+    return Math.max(1, this.w - 2 * EDGE_PAD) / (this.end - this.start);
   }
 
   /** Nivel de detalle legible para textos de marca. */
@@ -150,7 +178,9 @@ export class Timeline {
     return Math.min(this.end, Math.max(this.start, t));
   }
   _clampCenter() {
-    const half = this.w / 2 / this.ppy;
+    if (!Number.isFinite(this.ppy) || this.ppy <= 0) this.ppy = this.minPpy;
+    if (!Number.isFinite(this.center)) this.center = (this.start + this.end) / 2;
+    const half = Math.max(0, this.w / 2 - EDGE_PAD) / this.ppy;
     const lo = this.start + half, hi = this.end - half;
     this.center = lo > hi ? (this.start + this.end) / 2 : Math.min(hi, Math.max(lo, this.center));
   }
@@ -171,6 +201,7 @@ export class Timeline {
 
   _stopAnim() {
     this.anim = null;
+    this._inertia = null;
     this.velocity = 0;
   }
 
@@ -184,10 +215,10 @@ export class Timeline {
     const idx = Math.floor(this.center / minor);
     const level = STEPS.indexOf(major);
     const bucket = Math.floor(Math.log(this.ppy) / 0.09);
-    if (this._lastLevel !== null && level !== this._lastLevel) sound.tick(true);
+    // Un solo tipo de "tac" (liviano) para scroll y zoom: el tac grave de las marcas principales se sacó a pedido.
+    if (this._lastLevel !== null && level !== this._lastLevel) sound.tick();
     else if (this._lastTickIdx !== null && idx !== this._lastTickIdx && this._lastLevel === level) {
-      const tickT = (idx + (idx > this._lastTickIdx ? 0 : 1)) * minor;
-      sound.tick(this._isMultiple(tickT, major));
+      sound.tick();
     } else if (this._lastZoomBucket !== null && bucket !== this._lastZoomBucket) sound.tick(false);
     this._lastTickIdx = idx;
     this._lastLevel = level;
@@ -250,6 +281,7 @@ export class Timeline {
       const rect = c.getBoundingClientRect();
       if (e.pointerType === "mouse") {
         this.hoverX = e.clientX - rect.left;
+        this.lastMouseX = this.hoverX;
         this.requestDraw();
       }
       const p = this.pointers.get(e.pointerId);
@@ -318,7 +350,7 @@ export class Timeline {
       const k = Math.min(1, (now - a.t0) / a.dur);
       const e = easeInOut(k);
       this.ppy = this._clampPpy(Math.exp(a.l0 + (a.l1 - a.l0) * e));
-      this.center = a.c0 + (a.c1 - a.c0) * e;
+      this.center = a.anchor ? a.anchor.t - (a.anchor.x - this.w / 2) / this.ppy : a.c0 + (a.c1 - a.c0) * e;
       this._clampCenter();
       this._sounds();
       if (k >= 1) this.anim = null;
@@ -379,26 +411,30 @@ export class Timeline {
     this.axisY = axisY;
 
     // Bandas de épocas
-    const bandH = 0; // las sombras ocupan todo el alto
-    const bandY = axisY + 46, bandHt = 20;
-    ctx.font = `600 11px ${C.font}`;
+    // Las sombras ocupan la zona libre entre la tarjeta y el panel inferior (no cruzan el texto)
+    const bandH = Math.min(axisY - 120, this.insets.top + 12);
+    const zoneH = Math.max(axisY + 80, h - this.insets.bottom - 12) - bandH;
+    const bandY = axisY + 50, bandHt = 16;
+    ctx.font = `500 10px ${C.font}`;
     ctx.textBaseline = "middle";
+    ctx.textAlign = "left";
+    if ("letterSpacing" in ctx) ctx.letterSpacing = "1.5px";
+    ctx.fillStyle = C.inkFaint;
+    ctx.fillRect(0, bandY + bandHt, w, 1);
     for (const era of ERAS) {
       const x0 = Math.max(0, this.tToX(Math.max(era.from, this.start)));
       const x1 = Math.min(w, this.tToX(Math.min(era.to, this.end)));
       if (x1 <= x0) continue;
-      ctx.fillStyle = era.color + "55";
-      ctx.fillRect(x0, bandY, x1 - x0, bandHt);
-      ctx.fillStyle = C.inkFaint;
-      ctx.fillRect(x0, bandY, 1, bandHt);
+      // Corchete fino: marca vertical al inicio de cada época y nombre al lado
+      ctx.fillStyle = C.inkSoft;
+      ctx.fillRect(Math.round(x0), bandY, 1, bandHt + 1);
       const label = era.name.toUpperCase();
       const tw = ctx.measureText(label).width;
-      if (x1 - x0 > tw + 16) {
-        ctx.fillStyle = C.inkSoft;
-        ctx.textAlign = "center";
-        ctx.fillText(label, Math.min(Math.max((x0 + x1) / 2, x0 + tw / 2 + 8), x1 - tw / 2 - 8), bandY + bandHt / 2 + 1);
+      if (x1 - x0 > tw + 18) {
+        ctx.fillText(label, Math.round(x0) + 8, bandY + bandHt / 2 + 1);
       }
     }
+    if ("letterSpacing" in ctx) ctx.letterSpacing = "0px";
 
     // Brecha entre marca y respuesta
     if (this.guess !== null && this.answer !== null) {
@@ -407,7 +443,7 @@ export class Timeline {
       if (this.answerSpan) target = Math.min(Math.max(this.guess, this.answerSpan[0]), this.answerSpan[1]);
       const xa = this.tToX(this.guess), xb = this.tToX(target);
       ctx.fillStyle = C.gap;
-      ctx.fillRect(Math.min(xa, xb), bandH, Math.abs(xb - xa), h - bandH);
+      ctx.fillRect(Math.min(xa, xb), bandH, Math.abs(xb - xa), zoneH);
     }
 
     // Escala actual, como marca de agua
@@ -419,6 +455,12 @@ export class Timeline {
       ctx.textAlign = "left";
       ctx.textBaseline = "top";
       ctx.fillText(name, 16, axisY - 64);
+      // Aviso de que hay más historia a la izquierda (cuando no se ve el comienzo)
+      if (mj >= 1 && this.xToT(0) > this.start + 1) {
+        ctx.font = `500 11px ${C.font}`;
+        ctx.fillStyle = C.inkSoft;
+        ctx.fillText("← MÁS ATRÁS", 16, axisY - 34);
+      }
     }
 
     // Período real (año o mes completo) cuando la fecha no es un día exacto
@@ -426,10 +468,10 @@ export class Timeline {
       const x0 = this.tToX(this.answerSpan[0]), x1 = this.tToX(this.answerSpan[1]);
       if (x1 - x0 >= 3) {
         ctx.fillStyle = C.span;
-        ctx.fillRect(x0, bandH, x1 - x0, h - bandH);
+        ctx.fillRect(x0, bandH, x1 - x0, zoneH);
         ctx.fillStyle = C.answer;
-        ctx.fillRect(x0, bandH, 1.5, h - bandH);
-        ctx.fillRect(x1 - 1.5, bandH, 1.5, h - bandH);
+        ctx.fillRect(x0, bandH, 1.5, zoneH);
+        ctx.fillRect(x1 - 1.5, bandH, 1.5, zoneH);
       }
     }
 
@@ -483,7 +525,7 @@ export class Timeline {
       ctx.setLineDash([3, 4]);
       ctx.beginPath();
       ctx.moveTo(x, bandH);
-      ctx.lineTo(x, h);
+      ctx.lineTo(x, bandH + zoneH);
       ctx.stroke();
       ctx.setLineDash([]);
       this._bubble(x, axisY + 34, formatT(this.xToT(this.hoverX), this.detail), C.bubbleBg, C.bubbleInk, 11);

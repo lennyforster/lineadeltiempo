@@ -5,85 +5,102 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Story Guesser · ¿Cuándo pasó?</title>
   <meta name="description" content="Te mostramos un evento histórico y vos lo ubicás en la línea del tiempo. ¿Qué tan cerca podés quedar?" />
-  <meta name="theme-color" content="#2a1b10" />
+  <meta name="theme-color" content="#0c0c0b" />
   <meta property="og:title" content="Story Guesser" />
   <meta property="og:description" content="Ubicá eventos históricos en la línea del tiempo. ¿Qué tan cerca podés quedar?" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <header class="topbar">
     <button class="brand" id="brand" aria-label="Volver al inicio">
-      <img src="assets/favicon.svg" alt="" width="28" height="28" />
-      <span>Story Guesser</span>
+      <img src="assets/favicon.svg" alt="" width="30" height="30" />
+      <span>Story Guesser<sup>®</sup></span>
     </button>
     <div class="topbar-game" id="topbarGame" hidden>
-      <span class="pill" id="roundLabel">Ronda 1/5</span>
-      <span class="pill pill-score"><span id="totalScore">0</span> pts</span>
+      <span class="label">Ronda</span> <span class="pill" id="roundLabel">1/5</span>
+      <span class="label">Puntos</span> <span class="pill pill-score" id="totalScore">0</span>
     </div>
-    <button class="icon-btn" id="soundBtn" aria-label="Sonido" title="Sonido"></button>
+    <button class="icon-btn sound-btn" id="soundBtn" aria-label="Sonido" title="Sonido"><span>Sonido</span></button>
   </header>
 
   <!-- INICIO -->
-  <main id="home" class="screen">
+  <main id="home" class="home">
     <section class="hero">
-      <p class="eyebrow">Un juego de historia</p>
-      <h1>¿Cuándo pasó?</h1>
-      <p class="lead">Te mostramos un hecho histórico. Vos lo clavás en la línea del tiempo.<br />Cuanto más cerca, más puntos.</p>
-
-      <div class="mode-grid">
-        <button class="mode-card primary" id="playQuick">
-          <span class="mode-icon" aria-hidden="true">⏳</span>
-          <span class="mode-title">Partida rápida</span>
-          <span class="mode-sub">5 eventos al azar</span>
-        </button>
-        <button class="mode-card" id="playDaily">
-          <span class="mode-icon" aria-hidden="true">📜</span>
-          <span class="mode-title">Desafío del día</span>
-          <span class="mode-sub" id="dailySub">Los mismos 5 eventos para todos</span>
-        </button>
+      <div class="hero-meta">
+        <span class="label">(<span id="eventCount">243</span>) eventos</span>
+        <span class="label">3000 a.C. — hoy</span>
+        <span class="label hide-sm">Un juego de historia</span>
       </div>
 
-      <div class="eras">
-        <p class="eras-label">Épocas</p>
+      <h1 class="hero-title">¿Cuándo<br /><em>pasó?</em></h1>
+
+      <div class="hero-grid">
+        <p class="lead">Te mostramos un hecho histórico. Vos lo clavás en la línea del tiempo, de milenios a meses. Cuanto más cerca, más puntos.</p>
+
+        <nav class="modes" aria-label="Modos de juego">
+          <button class="mode-row primary" id="playQuick">
+            <span class="mode-num">01</span>
+            <span class="mode-text"><span class="mode-title">Partida rápida</span><span class="mode-sub">5 eventos al azar</span></span>
+            <span class="mode-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="mode-row" id="playDaily">
+            <span class="mode-num">02</span>
+            <span class="mode-text"><span class="mode-title">Desafío del día</span><span class="mode-sub" id="dailySub">Los mismos 5 eventos para todos</span></span>
+            <span class="mode-arrow" aria-hidden="true">→</span>
+          </button>
+          <div class="mode-row disabled" aria-disabled="true">
+            <span class="mode-num">03</span>
+            <span class="mode-text"><span class="mode-title">Batallas</span><span class="mode-sub">Contra otros jugadores · próximamente</span></span>
+            <span class="mode-arrow" aria-hidden="true">·</span>
+          </div>
+        </nav>
+      </div>
+    </section>
+
+    <div class="strip" id="heroStrip" aria-hidden="true"><div class="strip-track" id="stripTrack"></div></div>
+
+    <section class="options">
+      <div class="opt-block">
+        <p class="label">Épocas</p>
         <div class="chips" id="eraChips"></div>
       </div>
-
-      <label class="switch">
-        <input type="checkbox" id="eraHint" checked />
-        <span class="switch-track" aria-hidden="true"></span>
-        <span>Mostrar la época del evento como pista</span>
-      </label>
-
-      <div class="stats" id="stats"></div>
+      <div class="opt-block">
+        <p class="label">Pistas</p>
+        <label class="switch">
+          <input type="checkbox" id="eraHint" checked />
+          <span class="switch-track" aria-hidden="true"></span>
+          <span>Mostrar la época del evento</span>
+        </label>
+      </div>
+      <div class="opt-block">
+        <p class="label">Tus números</p>
+        <div class="stats" id="stats"><span class="muted">Todavía no jugaste ninguna partida.</span></div>
+      </div>
     </section>
 
     <section class="how">
-      <h2>Cómo se juega</h2>
+      <p class="label">Cómo se juega</p>
       <ol>
-        <li><strong>Leé el evento.</strong> Título y descripción, sin la fecha.</li>
-        <li><strong>Explorá la línea del tiempo.</strong> Rueda del mouse o pellizco para hacer zoom: de milenios a décadas, años y hasta meses. Arrastrá para moverte.</li>
-        <li><strong>Hacé clic para marcar</strong> y confirmá. Hasta 5000 puntos por ronda. Los eventos antiguos perdonan más error que los recientes.</li>
+        <li><span class="how-num">(1)</span><strong>Leé el evento.</strong> Título, imagen y descripción. La fecha, nunca.</li>
+        <li><span class="how-num">(2)</span><strong>Navegá el tiempo.</strong> Rueda o pellizco para hacer zoom: milenios, siglos, décadas, años, meses. Arrastrá para moverte.</li>
+        <li><span class="how-num">(3)</span><strong>Marcá y confirmá.</strong> Hasta 5000 puntos por ronda. Lo antiguo perdona más error que lo reciente.</li>
       </ol>
     </section>
 
-    <section class="soon">
-      <h2>Próximamente</h2>
-      <div class="soon-grid">
-        <div class="soon-card"><span aria-hidden="true">⚔️</span><strong>Batallas</strong><p>Jugá contra otros: a todos les toca el mismo evento.</p></div>
-        <div class="soon-card"><span aria-hidden="true">🏆</span><strong>Ranking semanal</strong><p>Competí por el mejor puntaje de la semana.</p></div>
-        <div class="soon-card"><span aria-hidden="true">✍️</span><strong>Creá eventos</strong><p>Sumá tus propios hechos históricos al juego.</p></div>
-        <div class="soon-card"><span aria-hidden="true">👤</span><strong>Tu cuenta</strong><p>Guardá tu progreso y tus estadísticas.</p></div>
-      </div>
-    </section>
-    <footer class="foot">Hecho con ♥ para curiosos de la historia · <span id="eventCount"></span> · Imágenes: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (los créditos aparecen en cada evento)</footer>
+    <footer class="foot">
+      <span>Story Guesser® — hecho para curiosos de la historia</span>
+      <span>Imágenes: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (créditos en cada evento)</span>
+      <span>Próximamente: cuentas, eventos creados por usuarios y ranking semanal</span>
+    </footer>
   </main>
 
   <!-- PARTIDA -->
   <main id="game" class="game" hidden>
+    <div class="backdrop" id="backdrop" aria-hidden="true"></div>
     <div class="timeline-stage" id="timelineStage">
       <canvas id="timeline" aria-label="Línea del tiempo. Hacé clic para marcar una fecha." tabindex="0"></canvas>
     </div>
@@ -91,7 +108,7 @@
     <article class="event-card" id="eventCard">
       <figure class="event-media" id="eventMedia">
         <img id="eventImg" alt="" decoding="async" />
-        <div class="media-locked" id="mediaLocked" hidden><span aria-hidden="true">🔒</span>La imagen muestra la fecha: se ve al revelar</div>
+        <div class="media-locked" id="mediaLocked" hidden>La imagen muestra la fecha. Se ve al revelar.</div>
       </figure>
       <div class="event-body">
         <div class="event-meta">
