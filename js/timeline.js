@@ -8,6 +8,7 @@ const STEPS = [1000, 500, 100, 50, 10, 5, 1, 1 / 12];
 const MAX_PPY = 3200; // ≈ 265 px por mes
 const LABEL_MIN_PX = 74;
 const MINOR_MIN_PX = 9;
+// Colores por defecto; se pisan con variables CSS (--tl-*) en el <canvas> para poder cambiar el estilo sin tocar JS.
 const COLORS = {
   ink: "#3b2614",
   inkSoft: "rgba(59,38,20,.55)",
@@ -15,7 +16,22 @@ const COLORS = {
   guess: "#a3341f",
   answer: "#2f6b3a",
   gap: "rgba(163,52,31,.13)",
+  span: "rgba(47,107,58,.16)",
+  bubbleBg: "rgba(59,38,20,.78)",
+  bubbleInk: "#f6ead2",
+  pinInk: "#fff8ea",
+  font: "Inter, system-ui, sans-serif",
+  display: "'Cormorant Garamond', Georgia, serif",
 };
+function readTheme(el) {
+  const cs = getComputedStyle(el);
+  const v = (name) => cs.getPropertyValue(name).trim();
+  const map = { ink: "--tl-ink", inkSoft: "--tl-ink-soft", inkFaint: "--tl-ink-faint", guess: "--tl-guess", answer: "--tl-answer",
+    gap: "--tl-gap", span: "--tl-span", bubbleBg: "--tl-bubble-bg", bubbleInk: "--tl-bubble-ink", pinInk: "--tl-pin-ink", font: "--tl-font", display: "--tl-display" };
+  const out = { ...COLORS };
+  for (const [k, n] of Object.entries(map)) if (v(n)) out[k] = v(n);
+  return out;
+}
 
 const easeInOut = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
 
@@ -38,6 +54,8 @@ export class Timeline {
     this._lastTickIdx = null;
     this._lastZoomBucket = null;
     this._lastLevel = null;
+    this.insets = { top: 0, bottom: 0 };
+    this.theme = readTheme(canvas);
 
     this._resize = this._resize.bind(this);
     this._frame = this._frame.bind(this);
@@ -48,6 +66,16 @@ export class Timeline {
   }
 
   // ---------- API pública ----------
+  /** Espacio ocupado por paneles flotantes arriba/abajo (px), para ubicar el eje en la zona libre. */
+  setInsets(top, bottom) {
+    this.insets = { top, bottom };
+    this.requestDraw();
+  }
+  refreshTheme() {
+    this.theme = readTheme(this.canvas);
+    this.requestDraw();
+  }
+
   reset(animated = true) {
     this.guess = null;
     this.answer = null;
@@ -341,30 +369,34 @@ export class Timeline {
   _draw() {
     const { ctx, w, h, dpr } = this;
     if (!w) return;
+    const C = this.theme;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, w, h);
 
     const L = this.xToT(-20), R = this.xToT(w + 20);
-    const axisY = Math.round(h * 0.58);
+    const free = Math.max(120, h - this.insets.top - this.insets.bottom);
+    const axisY = Math.round(this.insets.top + free * 0.55);
+    this.axisY = axisY;
 
     // Bandas de épocas
-    const bandH = 24;
-    ctx.font = "600 11px 'Inter', system-ui, sans-serif";
+    const bandH = 0; // las sombras ocupan todo el alto
+    const bandY = axisY + 46, bandHt = 20;
+    ctx.font = `600 11px ${C.font}`;
     ctx.textBaseline = "middle";
     for (const era of ERAS) {
       const x0 = Math.max(0, this.tToX(Math.max(era.from, this.start)));
       const x1 = Math.min(w, this.tToX(Math.min(era.to, this.end)));
       if (x1 <= x0) continue;
       ctx.fillStyle = era.color + "55";
-      ctx.fillRect(x0, 0, x1 - x0, bandH);
-      ctx.fillStyle = COLORS.inkFaint;
-      ctx.fillRect(x0, 0, 1, bandH);
+      ctx.fillRect(x0, bandY, x1 - x0, bandHt);
+      ctx.fillStyle = C.inkFaint;
+      ctx.fillRect(x0, bandY, 1, bandHt);
       const label = era.name.toUpperCase();
       const tw = ctx.measureText(label).width;
       if (x1 - x0 > tw + 16) {
-        ctx.fillStyle = COLORS.inkSoft;
+        ctx.fillStyle = C.inkSoft;
         ctx.textAlign = "center";
-        ctx.fillText(label, Math.min(Math.max((x0 + x1) / 2, x0 + tw / 2 + 8), x1 - tw / 2 - 8), bandH / 2 + 1);
+        ctx.fillText(label, Math.min(Math.max((x0 + x1) / 2, x0 + tw / 2 + 8), x1 - tw / 2 - 8), bandY + bandHt / 2 + 1);
       }
     }
 
@@ -374,7 +406,7 @@ export class Timeline {
       let target = this.answer;
       if (this.answerSpan) target = Math.min(Math.max(this.guess, this.answerSpan[0]), this.answerSpan[1]);
       const xa = this.tToX(this.guess), xb = this.tToX(target);
-      ctx.fillStyle = COLORS.gap;
+      ctx.fillStyle = C.gap;
       ctx.fillRect(Math.min(xa, xb), bandH, Math.abs(xb - xa), h - bandH);
     }
 
@@ -382,27 +414,27 @@ export class Timeline {
     {
       const { major: mj } = this._steps();
       const name = mj >= 500 ? "Milenios" : mj >= 50 ? "Siglos" : mj >= 5 ? "Décadas" : mj >= 1 ? "Años" : "Meses";
-      ctx.font = "italic 600 22px 'Cormorant Garamond', Georgia, serif";
-      ctx.fillStyle = "rgba(59,38,20,.16)";
+      ctx.font = `italic 600 22px ${C.display}`;
+      ctx.fillStyle = C.inkFaint;
       ctx.textAlign = "left";
       ctx.textBaseline = "top";
-      ctx.fillText(name, 14, bandH + 10);
+      ctx.fillText(name, 16, axisY - 64);
     }
 
     // Período real (año o mes completo) cuando la fecha no es un día exacto
     if (this.answer !== null && this.answerSpan) {
       const x0 = this.tToX(this.answerSpan[0]), x1 = this.tToX(this.answerSpan[1]);
       if (x1 - x0 >= 3) {
-        ctx.fillStyle = "rgba(47,107,58,.16)";
+        ctx.fillStyle = C.span;
         ctx.fillRect(x0, bandH, x1 - x0, h - bandH);
-        ctx.fillStyle = "rgba(47,107,58,.55)";
+        ctx.fillStyle = C.answer;
         ctx.fillRect(x0, bandH, 1.5, h - bandH);
         ctx.fillRect(x1 - 1.5, bandH, 1.5, h - bandH);
       }
     }
 
     // Eje
-    ctx.fillStyle = COLORS.ink;
+    ctx.fillStyle = C.ink;
     ctx.fillRect(0, axisY, w, 2);
 
     // Marcas
@@ -417,48 +449,48 @@ export class Timeline {
       for (let i = 0; i < levels.length; i++) if (this._isMultiple(p, levels[i])) { rank = levels.length - 1 - i; break; }
       const isMajor = this._isMultiple(p, major) || (p === 1 && major >= 1);
       const len = isMajor ? 26 : 7 + Math.min(rank, 3) * 5;
-      ctx.strokeStyle = isMajor ? COLORS.ink : COLORS.inkSoft;
+      ctx.strokeStyle = isMajor ? C.ink : C.inkSoft;
       ctx.lineWidth = isMajor ? 1.6 : 1;
       ctx.beginPath();
       ctx.moveTo(x, axisY - len);
       ctx.lineTo(x, axisY);
       ctx.stroke();
       if (isMajor) {
-        ctx.fillStyle = COLORS.ink;
+        ctx.fillStyle = C.ink;
         if (major < 1) {
           const a = Math.floor(p + 1e-9);
           const m = Math.round((p - a) * 12) % 12;
-          ctx.font = m === 0 ? "700 13px 'Inter', system-ui, sans-serif" : "500 12px 'Inter', system-ui, sans-serif";
+          ctx.font = m === 0 ? `700 13px ${C.font}` : `500 12px ${C.font}`;
           this._label(m === 0 ? formatYear(a) : MONTHS[m], x, axisY + 9);
         } else {
-          ctx.font = "600 13px 'Inter', system-ui, sans-serif";
+          ctx.font = `600 13px ${C.font}`;
           this._label(p === 1 && major > 1 ? "1 d.C." : formatYear(Math.round(p)), x, axisY + 9);
         }
       }
     }
     // Con zoom a nivel de meses, mostramos el año de contexto a la izquierda.
     if (major < 1) {
-      ctx.font = "700 12px 'Inter', system-ui, sans-serif";
+      ctx.font = `700 12px ${C.font}`;
       ctx.textAlign = "left";
-      ctx.fillStyle = COLORS.inkSoft;
-      ctx.fillText(formatYear(Math.floor(this.xToT(12))), 12, axisY + 30);
+      ctx.fillStyle = C.inkSoft;
+      ctx.fillText(formatYear(Math.floor(this.xToT(16))), 16, axisY - 36);
     }
 
     // Línea guía bajo el mouse
     if (this.hoverX !== null && !this.locked && this.pointers.size === 0) {
       const x = Math.round(this.hoverX) + 0.5;
-      ctx.strokeStyle = COLORS.inkFaint;
+      ctx.strokeStyle = C.inkFaint;
       ctx.setLineDash([3, 4]);
       ctx.beginPath();
       ctx.moveTo(x, bandH);
       ctx.lineTo(x, h);
       ctx.stroke();
       ctx.setLineDash([]);
-      this._bubble(x, h - 16, formatT(this.xToT(this.hoverX), this.detail), "rgba(59,38,20,.75)", "#f6ead2", 11);
+      this._bubble(x, axisY + 34, formatT(this.xToT(this.hoverX), this.detail), C.bubbleBg, C.bubbleInk, 11);
     }
 
-    if (this.answer !== null) this._pin(this.answer, axisY, COLORS.answer, "Real", 40);
-    if (this.guess !== null) this._pin(this.guess, axisY, COLORS.guess, this.answer !== null ? "Tu marca" : formatT(this.guess, this.detail), this.answer !== null ? 68 : 40);
+    if (this.answer !== null) this._pin(this.answer, axisY, C.answer, "Real", axisY - 104);
+    if (this.guess !== null) this._pin(this.guess, axisY, C.guess, this.answer !== null ? "Tu marca" : formatT(this.guess, this.detail), this.answer !== null ? axisY - 72 : axisY - 88);
   }
 
   _label(text, x, y) {
@@ -481,12 +513,12 @@ export class Timeline {
     ctx.beginPath();
     ctx.arc(x, axisY + 1, 5, 0, Math.PI * 2);
     ctx.fill();
-    this._bubble(x, labelY, label, color, "#fff8ea", 12);
+    this._bubble(x, labelY, label, color, this.theme.pinInk, 12);
   }
 
   _bubble(x, y, text, bg, fg, size) {
     const { ctx } = this;
-    ctx.font = `700 ${size}px 'Inter', system-ui, sans-serif`;
+    ctx.font = `700 ${size}px ${this.theme.font}`;
     const tw = ctx.measureText(text).width;
     const pw = tw + 16, ph = size + 10;
     const bx = Math.min(this.w - pw - 4, Math.max(4, x - pw / 2));

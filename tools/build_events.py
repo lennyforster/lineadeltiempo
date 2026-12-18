@@ -12,6 +12,18 @@ sys.path.insert(0, str(ROOT / "tools"))
 from events_src import EVENTS  # noqa: E402
 from tags import TAGS  # noqa: E402
 
+# Imágenes (Wikimedia Commons), en el mismo orden que EVENTS: [archivo, autor, licencia].
+# Se eligieron desde la imagen principal del artículo de es.wikipedia (sólo contenido libre).
+IMAGES = json.loads((ROOT / "tools" / "images_raw.json").read_text(encoding="utf-8"))
+# Imágenes que muestran la fecha escrita (portadas, actas, afiches): se ven recién al revelar.
+SPOILER_IMAGES = ("Ninety-Five_Theses", "De_revolutionibus", "Edit_de_nantes", "Title_page_first_edition_Don_Quijote",
+                  "Principia_title_page", "United_States_Declaration_of_Independence", "Acta_Independencia",
+                  "Communist-manifesto", "Origin_of_Species_title_page", "13th_Amendment", "Lei_Áurea",
+                  "Athens_1896_report_cover", "Manifestación_radical", "Treaty_of_Versailles",
+                  "German_instrument_of_surrender", "universal_declaration_of_human_rights", "Woodstock_flyer",
+                  "Arpanet_logical_map", "Archives_SHDGR", "Ninth_Symphony_original", "Magna_Carta")
+assert len(IMAGES) == len(EVENTS), "images_raw.json debe tener una entrada por evento"
+
 DATE_RE = re.compile(r"^(-?\d{1,4})(?:-(\d{2}))?(?:-(\d{2}))?$")
 CATS = ["Antigüedad", "Edad Media", "Edad Moderna", "Siglo XIX", "Siglo XX", "Siglo XXI"]
 
@@ -24,7 +36,7 @@ def slug(s):
 
 
 out, ids, errors = [], set(), []
-for title, desc, cat, date, approx in EVENTS:
+for idx, (title, desc, cat, date, approx) in enumerate(EVENTS):
     m = DATE_RE.match(date)
     if not m:
         errors.append(f"fecha inválida: {title} {date}")
@@ -46,6 +58,11 @@ for title, desc, cat, date, approx in EVENTS:
     if approx:
         ev["approx"] = True
     ev["tags"] = TAGS.get(ev["id"], [])
+    file, artist, lic = IMAGES[idx]
+    if not file.lower().endswith((".webm", ".ogv", ".mp4")):
+        ev["image"] = {"file": file, "credit": artist or "Wikimedia Commons", "license": lic}
+        if any(k in file for k in SPOILER_IMAGES):
+            ev["image"]["afterReveal"] = True
     if not ev["tags"]:
         errors.append(f"evento sin etiquetas temáticas: {ev['id']}")
     if cat not in CATS:

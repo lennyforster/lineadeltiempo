@@ -52,6 +52,12 @@
         <div class="chips" id="eraChips"></div>
       </div>
 
+      <label class="switch">
+        <input type="checkbox" id="eraHint" checked />
+        <span class="switch-track" aria-hidden="true"></span>
+        <span>Mostrar la época del evento como pista</span>
+      </label>
+
       <div class="stats" id="stats"></div>
     </section>
 
@@ -73,52 +79,58 @@
         <div class="soon-card"><span aria-hidden="true">👤</span><strong>Tu cuenta</strong><p>Guardá tu progreso y tus estadísticas.</p></div>
       </div>
     </section>
-    <footer class="foot">Hecho con ♥ para curiosos de la historia · <span id="eventCount"></span></footer>
+    <footer class="foot">Hecho con ♥ para curiosos de la historia · <span id="eventCount"></span> · Imágenes: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> (los créditos aparecen en cada evento)</footer>
   </main>
 
   <!-- PARTIDA -->
-  <main id="game" class="screen game" hidden>
+  <main id="game" class="game" hidden>
+    <div class="timeline-stage" id="timelineStage">
+      <canvas id="timeline" aria-label="Línea del tiempo. Hacé clic para marcar una fecha." tabindex="0"></canvas>
+    </div>
+
     <article class="event-card" id="eventCard">
-      <div class="event-meta">
-        <span class="chip" id="eventCategory"></span>
-        <span class="event-round" id="eventRound"></span>
+      <figure class="event-media" id="eventMedia">
+        <img id="eventImg" alt="" decoding="async" />
+        <div class="media-locked" id="mediaLocked" hidden><span aria-hidden="true">🔒</span>La imagen muestra la fecha: se ve al revelar</div>
+      </figure>
+      <div class="event-body">
+        <div class="event-meta">
+          <span class="chip" id="eventCategory"></span>
+          <span class="event-round" id="eventRound"></span>
+        </div>
+        <h2 id="eventTitle"></h2>
+        <p id="eventDesc"></p>
+        <a class="credit" id="eventCredit" target="_blank" rel="noopener"></a>
       </div>
-      <h2 id="eventTitle"></h2>
-      <p id="eventDesc"></p>
+      <button class="card-toggle" id="cardToggle" aria-label="Minimizar tarjeta" aria-expanded="true">▾</button>
     </article>
 
-    <section class="timeline-wrap">
-      <div class="timeline-stage" id="timelineStage">
-        <canvas id="timeline" aria-label="Línea del tiempo. Hacé clic para marcar una fecha." tabindex="0"></canvas>
-      </div>
-      <div class="timeline-tools">
-        <span class="hint" id="hint">Rueda o pellizco = zoom · Arrastrá = mover · Clic = marcar</span>
-        <div class="zoom-btns">
-          <button class="icon-btn small" id="zoomOut" aria-label="Alejar">−</button>
-          <button class="icon-btn small" id="zoomIn" aria-label="Acercar">+</button>
-          <button class="icon-btn small" id="zoomReset" aria-label="Ver todo" title="Ver todo">⤢</button>
+    <div class="zoom-btns" id="zoomBtns">
+      <button class="icon-btn" id="zoomIn" aria-label="Acercar">+</button>
+      <button class="icon-btn" id="zoomOut" aria-label="Alejar">−</button>
+      <button class="icon-btn" id="zoomReset" aria-label="Ver todo" title="Ver todo">⤢</button>
+    </div>
+
+    <div class="bottom-dock" id="bottomDock">
+      <section class="action-bar" id="actionBar">
+        <div class="guess-readout" id="guessReadout"><span class="hint" id="hint">Rueda o pellizco = zoom · Arrastrá = mover · Clic = marcar</span></div>
+        <button class="btn primary" id="confirmBtn" disabled>Confirmar</button>
+      </section>
+
+      <section class="result" id="resultPanel" hidden>
+        <div class="result-main">
+          <p class="verdict" id="verdict"></p>
+          <p class="points"><span id="roundPoints">0</span><small> / 5000</small></p>
+          <div class="bar"><div class="bar-fill" id="roundBar"></div></div>
         </div>
-      </div>
-    </section>
-
-    <section class="action-bar" id="actionBar">
-      <div class="guess-readout" id="guessReadout">Marcá un momento en la línea del tiempo</div>
-      <button class="btn primary" id="confirmBtn" disabled>Confirmar</button>
-    </section>
-
-    <section class="result" id="resultPanel" hidden>
-      <div class="result-main">
-        <p class="verdict" id="verdict"></p>
-        <p class="points"><span id="roundPoints">0</span><small> / 5000</small></p>
-        <div class="bar"><div class="bar-fill" id="roundBar"></div></div>
-      </div>
-      <div class="result-info">
-        <p><span class="dot answer"></span>Fecha real: <strong id="realDate"></strong></p>
-        <p><span class="dot guess"></span>Tu marca: <strong id="yourDate"></strong></p>
-        <p class="muted">Diferencia: <strong id="distance"></strong></p>
-      </div>
-      <button class="btn primary" id="nextBtn">Siguiente</button>
-    </section>
+        <div class="result-info">
+          <p><span class="dot answer"></span>Fecha real: <strong id="realDate"></strong></p>
+          <p><span class="dot guess"></span>Tu marca: <strong id="yourDate"></strong></p>
+          <p class="muted">Diferencia: <strong id="distance"></strong></p>
+        </div>
+        <button class="btn primary" id="nextBtn">Siguiente</button>
+      </section>
+    </div>
   </main>
 
   <!-- RESUMEN -->

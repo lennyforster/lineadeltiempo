@@ -11,6 +11,19 @@ import { getStats, recordGame } from "./storage.js";
 const $ = (id) => document.getElementById(id);
 const CATEGORIES = ["Antigüedad", "Edad Media", "Edad Moderna", "Siglo XIX", "Siglo XX", "Siglo XXI"];
 const ERA_KEY = "sg.eras";
+const HINT_KEY = "sg.eraHint";
+const HINT_TEXT = matchMedia("(pointer: coarse)").matches
+  ? "Pellizcá = zoom · Deslizá = mover · Tocá = marcar"
+  : "Rueda o pellizco = zoom · Arrastrá = mover · Clic = marcar";
+
+/** URL de la imagen en Wikimedia Commons (miniatura del ancho pedido). */
+function imageUrl(img, width = 960) {
+  return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(img.file)}?width=${width}`;
+}
+function imagePage(img) {
+  return `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(img.file)}`;
+}
+const showEraHint = () => localStorage.getItem(HINT_KEY) !== "off";
 
 let events = [];
 let timeline = null;
@@ -30,6 +43,7 @@ function loadEras() {
 function show(screen) {
   for (const id of ["home", "game", "summary"]) $(id).hidden = id !== screen;
   $("topbarGame").hidden = screen !== "game";
+  document.body.classList.toggle("in-game", screen === "game");
   window.scrollTo(0, 0);
 }
 
@@ -96,6 +110,10 @@ function startGame(mode) {
   show("game");
   if (!timeline) {
     timeline = new Timeline($("timeline"), { onPlace: onPlace });
+    const ro = new ResizeObserver(updateInsets);
+    ro.observe($("eventCard"));
+    ro.observe($("bottomDock"));
+    window.addEventListener("resize", updateInsets);
   }
   startRound();
 }
@@ -107,6 +125,7 @@ function startRound() {
   $("roundLabel").textContent = `Ronda ${game.round + 1}/${game.events.length}`;
   $("totalScore").textContent = game.total.toLocaleString("es-AR");
   $("eventCategory").textContent = ev.category;
+  $("eventCategory").hidden = !showEraHint();
   $("eventRound").textContent = game.mode === "daily" ? "Desafío del día" : "Partida rápida";
   $("eventTitle").textContent = ev.title;
   $("eventDesc").textContent = ev.desc;
@@ -117,8 +136,17 @@ function startRound() {
   $("actionBar").hidden = false;
   $("resultPanel").hidden = true;
   $("confirmBtn").disabled = true;
-  $("guessReadout").textContent = "Marcá un momento en la línea del tiempo";
+  $("guessReadout").innerHTML = "";
+  const hint = document.createElement("span");
+  hint.className = "hint";
+  hint.textContent = HINT_TEXT;
+  $("guessReadout").append(hint);
+  setImage(ev, false);
+  // Precargar la imagen de la próxima ronda
+  const nextEv = game.events[game.round + 1];
+  if (nextEv && nextEv.image && !nextEv.image.afterReveal) new Image().src = imageUrl(nextEv.image);
   timeline.reset(game.round > 0);
+  requestAnimationFrame(updateInsets);
 }
 
 function onPlace(t) {
@@ -139,9 +167,10 @@ function confirmGuess() {
   const ev = game.events[game.round];
   const res = scoreGuess(ev, game.guess);
   game.total += res.score;
-  game.rounds.push({ id: ev.id, title: ev.title, date: formatEventDate(ev), guess: game.guess, ...res });
+  game.rounds.push({ id: ev.id, title: ev.title, date: formatEventDate(ev), image: ev.image || null, guess: game.guess, ...res });
 
   timeline.reveal(eventTime(ev), eventSpan(ev));
+  if (ev.image && ev.image.afterReveal) setImage(ev, true);
   sound.reveal(res.score / MAX_ROUND_SCORE);
 
   $("actionBar").hidden = true;
@@ -184,6 +213,12 @@ function finish() {
   list.innerHTML = "";
   for (const r of game.rounds) {
     const li = document.createElement("li");
+    const im = document.createElement("img");
+    im.className = "rimg";
+    im.alt = "";
+    im.loading = "lazy";
+    if (r.image) im.src = imageUrl(r.image, 330);
+    li.append(im);
     const t = document.createElement("span");
     t.className = "rt";
     t.textContent = r.title;
@@ -285,8 +320,48 @@ function goHome() {
   show("home");
 }
 
+function setImage(ev, revealed) {
+  const card = $("eventCard"), media = $("eventMedia"), img = $("eventImg");
+  const im = ev.image;
+  card.classList.toggle("no-image", !im);
+  media.classList.toggle("no-image", !im);
+  img.classList.remove("loaded");
+  img.removeAttribute("src");
+  $("mediaLocked").hidden = true;
+  $("eventCredit").hidden = !im;
+  if (!im) return;
+  $("eventCredit").textContent = `Imagen: ${im.credit} · ${im.license} · Wikimedia Commons`;
+  $("eventCredit").href = imagePage(im);
+  if (im.afterReveal && !revealed) {
+    $("mediaLocked").hidden = false;
+    return;
+  }
+  img.onload = () => img.classList.add("loaded");
+  img.onerror = () => { card.classList.add("no-image"); media.classList.add("no-image"); };
+  img.src = imageUrl(im);
+}
+
+/** Le dice a la línea del tiempo cuánto lugar ocupan la tarjeta y el panel inferior. */
+function updateInsets() {
+  if (!timeline || $("game").hidden) return;
+  const card = $("eventCard").getBoundingClientRect();
+  const dock = $("bottomDock").getBoundingClientRect();
+  const bottom = Math.max(0, window.innerHeight - dock.top);
+  timeline.setInsets(card.bottom, bottom);
+  $("game").style.setProperty("--dock-h", `${bottom + 12}px`);
+}
+
 async function init() {
-  if (matchMedia("(pointer: coarse)").matches) $("hint").textContent = "Pellizcá = zoom · Deslizá = mover · Tocá = marcar";
+  $("eraHint").checked = showEraHint();
+  $("eraHint").addEventListener("change", (e) => {
+    localStorage.setItem(HINT_KEY, e.target.checked ? "on" : "off");
+    sound.click();
+  });
+  $("cardToggle").addEventListener("click", () => {
+    const c = $("eventCard").classList.toggle("collapsed");
+    $("cardToggle").setAttribute("aria-expanded", String(!c));
+    $("cardToggle").setAttribute("aria-label", c ? "Mostrar tarjeta" : "Minimizar tarjeta");
+  });
   renderSoundBtn();
   bindUI();
   try {
