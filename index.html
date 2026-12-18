@@ -5,14 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Story Guesser · ¿Cuándo pasó?</title>
   <meta name="description" content="Te mostramos un evento histórico y vos lo ubicás en la línea del tiempo. ¿Qué tan cerca podés quedar?" />
-  <meta name="theme-color" content="#0c0c0b" />
+  <meta name="theme-color" content="#17110c" />
+  <script>
+    // Estilo elegido (?theme=papel en la URL o el selector del inicio). Se aplica antes de pintar.
+    (function () {
+      var ok = ["archivo", "papel", "atardecer"];
+      var q = new URLSearchParams(location.search).get("theme");
+      var t = ok.indexOf(q) >= 0 ? q : localStorage.getItem("sg.theme");
+      if (ok.indexOf(t) < 0) t = "archivo";
+      if (q === t) localStorage.setItem("sg.theme", t);
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
   <meta property="og:title" content="Story Guesser" />
   <meta property="og:description" content="Ubicá eventos históricos en la línea del tiempo. ¿Qué tan cerca podés quedar?" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=20261218c" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=20261218d" />
 </head>
 <body>
   <header class="topbar">
@@ -69,6 +80,14 @@
         <div class="chips" id="eraChips"></div>
       </div>
       <div class="opt-block">
+        <p class="label">Estilo</p>
+        <div class="theme-picker" id="themePicker">
+          <button class="chip-btn theme-btn" data-theme="archivo"><i style="background:#17110c"></i>Archivo</button>
+          <button class="chip-btn theme-btn" data-theme="papel"><i style="background:#efe5d2"></i>Papel</button>
+          <button class="chip-btn theme-btn" data-theme="atardecer"><i style="background:#c2562a"></i>Atardecer</button>
+        </div>
+      </div>
+      <div class="opt-block">
         <p class="label">Pistas</p>
         <label class="switch">
           <input type="checkbox" id="eraHint" checked />
@@ -100,7 +119,6 @@
 
   <!-- PARTIDA -->
   <main id="game" class="game" hidden>
-    <div class="backdrop" id="backdrop" aria-hidden="true"></div>
     <div class="timeline-stage" id="timelineStage">
       <canvas id="timeline" aria-label="Línea del tiempo. Hacé clic para marcar una fecha." tabindex="0"></canvas>
     </div>
@@ -166,6 +184,6 @@
     </section>
   </main>
 
-  <script type="module" src="js/app.js?v=20261218c"></script>
+  <script type="module" src="js/app.js?v=20261218d"></script>
 </body>
 </html>

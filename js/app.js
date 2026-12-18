@@ -1,12 +1,12 @@
 // Flujo de la app: inicio → partida (5 rondas) → resumen.
-import { CONFIG, ERAS } from "./config.js?v=20261218c";
-import { Timeline } from "./timeline.js?v=20261218c";
-import { sound } from "./audio.js?v=20261218c";
-import { loadEvents, getPool, pickEvents } from "./events.js?v=20261218c";
-import { scoreGuess, verdict, MAX_ROUND_SCORE } from "./scoring.js?v=20261218c";
-import { eventTime, eventSpan, formatEventDate, formatT, formatDistance } from "./time.js?v=20261218c";
-import { hashString, todayKey } from "./rng.js?v=20261218c";
-import { getStats, recordGame } from "./storage.js?v=20261218c";
+import { CONFIG, ERAS } from "./config.js?v=20261218d";
+import { Timeline } from "./timeline.js?v=20261218d";
+import { sound } from "./audio.js?v=20261218d";
+import { loadEvents, getPool, pickEvents } from "./events.js?v=20261218d";
+import { scoreGuess, verdict, MAX_ROUND_SCORE } from "./scoring.js?v=20261218d";
+import { eventTime, eventSpan, formatEventDate, formatT, formatDistance } from "./time.js?v=20261218d";
+import { hashString, todayKey } from "./rng.js?v=20261218d";
+import { getStats, recordGame } from "./storage.js?v=20261218d";
 
 const $ = (id) => document.getElementById(id);
 const CATEGORIES = ["Antigüedad", "Edad Media", "Edad Moderna", "Siglo XIX", "Siglo XX", "Siglo XXI"];
@@ -120,7 +120,7 @@ function setEras(list) {
 }
 
 // ---------- Partida ----------
-/** Vista inicial de la línea: desde el año 1000 (o desde la época elegida más antigua). */
+/** Vista inicial de la línea: desde 500 a.C. (o desde la época elegida más antigua). */
 function homeRange(mode) {
   let from = CONFIG.homeStart;
   if (mode !== "daily" && selectedEras.length) {
@@ -152,6 +152,7 @@ function startGame(mode) {
     window.addEventListener("resize", updateInsets);
   }
   timeline.setHome(home[0], home[1]);
+  timeline.refreshTheme();
   timeline.refresh(); // medir ya: la pantalla recién dejó de estar oculta
   startRound();
 }
@@ -365,7 +366,6 @@ function setImage(ev, revealed) {
   media.classList.toggle("no-image", !im);
   img.classList.remove("loaded");
   img.removeAttribute("src");
-  $("backdrop").classList.remove("on");
   $("mediaLocked").hidden = true;
   $("eventCredit").hidden = !im;
   if (!im) return;
@@ -376,12 +376,7 @@ function setImage(ev, revealed) {
     return;
   }
   const url = imageUrl(im);
-  img.onload = () => {
-    img.classList.add("loaded");
-    const bd = $("backdrop");
-    bd.style.backgroundImage = `url("${url}")`;
-    bd.classList.add("on");
-  };
+  img.onload = () => img.classList.add("loaded");
   img.onerror = () => { card.classList.add("no-image"); media.classList.add("no-image"); };
   img.src = url;
 }
@@ -396,7 +391,18 @@ function updateInsets() {
   $("game").style.setProperty("--dock-h", `${bottom + 12}px`);
 }
 
+const THEME_COLORS = { archivo: "#17110c", papel: "#efe5d2", atardecer: "#2b130b" };
+function setTheme(t) {
+  document.documentElement.dataset.theme = t;
+  localStorage.setItem("sg.theme", t);
+  document.querySelector('meta[name="theme-color"]').content = THEME_COLORS[t];
+  for (const b of document.querySelectorAll(".theme-btn")) b.setAttribute("aria-pressed", String(b.dataset.theme === t));
+  if (timeline) timeline.refreshTheme();
+}
+
 async function init() {
+  setTheme(document.documentElement.dataset.theme || "archivo");
+  for (const b of document.querySelectorAll(".theme-btn")) b.addEventListener("click", () => { setTheme(b.dataset.theme); sound.click(); });
   $("eraHint").checked = showEraHint();
   $("eraHint").addEventListener("change", (e) => {
     localStorage.setItem(HINT_KEY, e.target.checked ? "on" : "off");

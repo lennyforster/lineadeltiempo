@@ -4,10 +4,10 @@ export const CONFIG = {
   timelineStart: -3199, // un poco antes de 3000 a.C. para tener margen visual
   timelineEnd: new Date().getUTCFullYear() + 3,
   // Vista inicial de cada ronda: desde acá hasta hoy (lo anterior se alcanza con zoom o arrastrando).
-  homeStart: 1000,
+  homeStart: -520, // ≈ 500 a.C. (año astronómico -499), con un poco de margen
   presentYear: new Date().getUTCFullYear() + new Date().getUTCMonth() / 12,
   roundsPerGame: 5,
-  eventsUrl: "data/events.json?v=20261218c",
+  eventsUrl: "data/events.json?v=20261218d",
 
   // FASE 2/3 (todavía no implementado): datos del backend.
   // Recomendado: Supabase (Postgres + Auth + Realtime). Ver docs/ARQUITECTURA.md.

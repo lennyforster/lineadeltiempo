@@ -1,8 +1,8 @@
 // Fuente de eventos. Hoy lee el JSON estático; en la Fase 2 se suma un
 // proveedor remoto (Supabase) con eventos creados por usuarios, sin tocar el juego:
 // el juego sólo usa getPool() y pickEvents().
-import { CONFIG } from "./config.js?v=20261218c";
-import { mulberry32, shuffle } from "./rng.js?v=20261218c";
+import { CONFIG } from "./config.js?v=20261218d";
+import { mulberry32, shuffle } from "./rng.js?v=20261218d";
 
 let cache = null;
 
