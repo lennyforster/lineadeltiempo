@@ -1,0 +1,2949 @@
+{
+ "version": 1,
+ "source": "core",
+ "events": [
+  {
+   "id": "se-construye-la-gran-piramide-de-guiza",
+   "title": "Se construye la Gran Pirámide de Guiza",
+   "desc": "El faraón Keops manda levantar en Egipto la mayor de las pirámides, que fue la estructura más alta hecha por humanos durante casi cuatro mil años.",
+   "category": "Antigüedad",
+   "year": -2560,
+   "approx": true,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "el-codigo-de-hammurabi",
+   "title": "El Código de Hammurabi",
+   "desc": "El rey de Babilonia hace grabar en una estela de piedra uno de los conjuntos de leyes escritas más antiguos que se conservan: «ojo por ojo, diente por diente».",
+   "category": "Antigüedad",
+   "year": -1754,
+   "approx": true,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "la-batalla-de-qadesh",
+   "title": "La batalla de Qadesh",
+   "desc": "Egipcios de Ramsés II e hititas se enfrentan en Siria en una de las mayores batallas de carros de la historia; años después firmarán el primer tratado de paz documentado.",
+   "category": "Antigüedad",
+   "year": -1274,
+   "approx": true,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "los-primeros-juegos-olimpicos",
+   "title": "Los primeros Juegos Olímpicos",
+   "desc": "Según la tradición griega, en Olimpia se celebran por primera vez los juegos en honor a Zeus. La única prueba era una carrera a pie.",
+   "category": "Antigüedad",
+   "year": -776,
+   "approx": true,
+   "tags": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "la-fundacion-de-roma",
+   "title": "La fundación de Roma",
+   "desc": "Según la leyenda, Rómulo traza los límites de una nueva ciudad sobre el monte Palatino tras enfrentarse con su hermano Remo.",
+   "category": "Antigüedad",
+   "year": -753,
+   "approx": true,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "nace-confucio",
+   "title": "Nace Confucio",
+   "desc": "En el estado chino de Lu nace el pensador cuyas enseñanzas sobre la ética, la familia y el buen gobierno marcarán a Asia oriental durante milenios.",
+   "category": "Antigüedad",
+   "year": -551,
+   "approx": true,
+   "tags": [
+    "religion"
+   ]
+  },
+  {
+   "id": "la-batalla-de-maraton",
+   "title": "La batalla de Maratón",
+   "desc": "Los atenienses derrotan a un ejército persa mucho más numeroso. Según la leyenda, un mensajero corrió hasta Atenas para anunciar la victoria.",
+   "category": "Antigüedad",
+   "year": -490,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "la-batalla-de-las-termopilas",
+   "title": "La batalla de las Termópilas",
+   "desc": "Trescientos espartanos del rey Leónidas y sus aliados resisten durante días al enorme ejército persa de Jerjes en un estrecho paso de montaña.",
+   "category": "Antigüedad",
+   "year": -480,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "comienza-la-construccion-del-partenon",
+   "title": "Comienza la construcción del Partenón",
+   "desc": "En la Acrópolis de Atenas, bajo el gobierno de Pericles, se empieza a levantar el templo dedicado a la diosa Atenea.",
+   "category": "Antigüedad",
+   "year": -447,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "muere-socrates",
+   "title": "Muere Sócrates",
+   "desc": "Condenado por un tribunal ateniense por «corromper a la juventud» e impiedad, el filósofo bebe la cicuta.",
+   "category": "Antigüedad",
+   "year": -399,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "la-batalla-de-gaugamela",
+   "title": "La batalla de Gaugamela",
+   "desc": "Alejandro Magno vence a Darío III en la batalla decisiva que derrumba al Imperio persa aqueménida.",
+   "category": "Antigüedad",
+   "year": -331,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "muere-alejandro-magno",
+   "title": "Muere Alejandro Magno",
+   "desc": "El conquistador macedonio muere en Babilonia con apenas 32 años, dejando un imperio que se extendía de Grecia hasta la India.",
+   "category": "Antigüedad",
+   "year": -323,
+   "tags": [
+    "guerras",
+    "politica"
+   ]
+  },
+  {
+   "id": "qin-shi-huang-unifica-china",
+   "title": "Qin Shi Huang unifica China",
+   "desc": "El rey de Qin conquista a los últimos reinos rivales y se proclama primer emperador de una China unificada.",
+   "category": "Antigüedad",
+   "year": -221,
+   "tags": [
+    "guerras",
+    "politica"
+   ]
+  },
+  {
+   "id": "anibal-cruza-los-alpes",
+   "title": "Aníbal cruza los Alpes",
+   "desc": "El general cartaginés atraviesa las montañas con su ejército y sus elefantes de guerra para invadir Italia.",
+   "category": "Antigüedad",
+   "year": -218,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "la-destruccion-de-cartago",
+   "title": "La destrucción de Cartago",
+   "desc": "Al final de la Tercera Guerra Púnica, Roma arrasa la ciudad de Cartago tras un largo asedio.",
+   "category": "Antigüedad",
+   "year": -146,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "julio-cesar-cruza-el-rubicon",
+   "title": "Julio César cruza el Rubicón",
+   "desc": "«Alea iacta est»: César cruza con sus tropas el río que marcaba el límite de Italia, desatando la guerra civil.",
+   "category": "Antigüedad",
+   "year": -49,
+   "tags": [
+    "guerras",
+    "politica"
+   ]
+  },
+  {
+   "id": "el-asesinato-de-julio-cesar",
+   "title": "El asesinato de Julio César",
+   "desc": "En los idus de marzo, un grupo de senadores apuñala al dictador durante una sesión del Senado romano.",
+   "category": "Antigüedad",
+   "year": -44,
+   "month": 3,
+   "day": 15,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "la-batalla-de-actium",
+   "title": "La batalla de Actium",
+   "desc": "La flota de Octavio derrota a las de Marco Antonio y Cleopatra frente a las costas de Grecia.",
+   "category": "Antigüedad",
+   "year": -31,
+   "month": 9,
+   "day": 2,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "octavio-recibe-el-titulo-de-augusto",
+   "title": "Octavio recibe el título de Augusto",
+   "desc": "El Senado romano otorga a Octavio el nombre de Augusto: es el comienzo del Imperio romano.",
+   "category": "Antigüedad",
+   "year": -27,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "el-gran-incendio-de-roma",
+   "title": "El gran incendio de Roma",
+   "desc": "Un incendio arrasa gran parte de la capital del Imperio durante días. Nerón culpará a los cristianos.",
+   "category": "Antigüedad",
+   "year": 64,
+   "month": 7,
+   "tags": [
+    "desastres"
+   ]
+  },
+  {
+   "id": "la-erupcion-del-vesubio",
+   "title": "La erupción del Vesubio",
+   "desc": "El volcán sepulta bajo cenizas las ciudades de Pompeya y Herculano, que quedarán congeladas en el tiempo.",
+   "category": "Antigüedad",
+   "year": 79,
+   "tags": [
+    "desastres"
+   ]
+  },
+  {
+   "id": "se-inaugura-el-coliseo",
+   "title": "Se inaugura el Coliseo",
+   "desc": "El emperador Tito inaugura el gran anfiteatro Flavio de Roma con juegos que duran cien días.",
+   "category": "Antigüedad",
+   "year": 80,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "comienza-el-muro-de-adriano",
+   "title": "Comienza el Muro de Adriano",
+   "desc": "El emperador ordena construir una muralla de lado a lado de Britania para marcar el límite norte del Imperio.",
+   "category": "Antigüedad",
+   "year": 122,
+   "approx": true,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "el-edicto-de-milan",
+   "title": "El Edicto de Milán",
+   "desc": "Los emperadores Constantino y Licinio establecen la libertad de culto en el Imperio romano, poniendo fin a la persecución de los cristianos.",
+   "category": "Antigüedad",
+   "year": 313,
+   "tags": [
+    "religion",
+    "politica"
+   ]
+  },
+  {
+   "id": "el-concilio-de-nicea",
+   "title": "El Concilio de Nicea",
+   "desc": "Convocados por Constantino, obispos de todo el Imperio se reúnen para fijar la doctrina cristiana y redactan el Credo.",
+   "category": "Antigüedad",
+   "year": 325,
+   "tags": [
+    "religion"
+   ]
+  },
+  {
+   "id": "los-visigodos-saquean-roma",
+   "title": "Los visigodos saquean Roma",
+   "desc": "Las tropas de Alarico entran en Roma: es la primera vez en ochocientos años que la ciudad cae ante un enemigo extranjero.",
+   "category": "Antigüedad",
+   "year": 410,
+   "month": 8,
+   "day": 24,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "cae-el-imperio-romano-de-occidente",
+   "title": "Cae el Imperio romano de Occidente",
+   "desc": "El caudillo germano Odoacro depone a Rómulo Augústulo, el último emperador romano de Occidente.",
+   "category": "Antigüedad",
+   "year": 476,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "se-consagra-santa-sofia",
+   "title": "Se consagra Santa Sofía",
+   "desc": "El emperador Justiniano inaugura en Constantinopla la enorme basílica cuya cúpula asombrará al mundo durante siglos.",
+   "category": "Edad Media",
+   "year": 537,
+   "tags": [
+    "arte-y-cultura",
+    "religion"
+   ]
+  },
+  {
+   "id": "la-hegira",
+   "title": "La Hégira",
+   "desc": "Mahoma emigra de La Meca a Medina. Este viaje marca el año uno del calendario islámico.",
+   "category": "Edad Media",
+   "year": 622,
+   "tags": [
+    "religion"
+   ]
+  },
+  {
+   "id": "la-batalla-de-tours-poitiers",
+   "title": "La batalla de Tours (Poitiers)",
+   "desc": "Carlos Martel detiene el avance musulmán en Francia, en una de las batallas más célebres de la Edad Media.",
+   "category": "Edad Media",
+   "year": 732,
+   "tags": [
+    "guerras",
+    "religion"
+   ]
+  },
+  {
+   "id": "los-vikingos-atacan-lindisfarne",
+   "title": "Los vikingos atacan Lindisfarne",
+   "desc": "Guerreros nórdicos saquean el monasterio de esta isla inglesa: suele tomarse como el inicio de la era vikinga.",
+   "category": "Edad Media",
+   "year": 793,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "carlomagno-es-coronado-emperador",
+   "title": "Carlomagno es coronado emperador",
+   "desc": "En la basílica de San Pedro, el papa León III corona emperador al rey de los francos en el día de Navidad.",
+   "category": "Edad Media",
+   "year": 800,
+   "month": 12,
+   "day": 25,
+   "tags": [
+    "politica",
+    "religion"
+   ]
+  },
+  {
+   "id": "el-gran-cisma-de-oriente",
+   "title": "El Gran Cisma de Oriente",
+   "desc": "Roma y Constantinopla se excomulgan mutuamente: el cristianismo se divide entre la Iglesia católica y la ortodoxa.",
+   "category": "Edad Media",
+   "year": 1054,
+   "tags": [
+    "religion"
+   ]
+  },
+  {
+   "id": "la-batalla-de-hastings",
+   "title": "La batalla de Hastings",
+   "desc": "Guillermo de Normandía derrota al rey Haroldo II y conquista Inglaterra.",
+   "category": "Edad Media",
+   "year": 1066,
+   "month": 10,
+   "day": 14,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "nace-la-universidad-de-bolonia",
+   "title": "Nace la Universidad de Bolonia",
+   "desc": "En Italia se funda la que se considera la universidad más antigua del mundo occidental en funcionamiento continuo.",
+   "category": "Edad Media",
+   "year": 1088,
+   "approx": true,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "los-cruzados-toman-jerusalen",
+   "title": "Los cruzados toman Jerusalén",
+   "desc": "La Primera Cruzada culmina con la conquista de la ciudad santa tras un sangriento asedio.",
+   "category": "Edad Media",
+   "year": 1099,
+   "month": 7,
+   "day": 15,
+   "tags": [
+    "guerras",
+    "religion"
+   ]
+  },
+  {
+   "id": "gengis-kan-es-proclamado-gran-kan",
+   "title": "Gengis Kan es proclamado gran kan",
+   "desc": "Una asamblea de tribus nómadas proclama a Temujín soberano de todos los mongoles. Comienza el mayor imperio terrestre de la historia.",
+   "category": "Edad Media",
+   "year": 1206,
+   "tags": [
+    "politica",
+    "guerras"
+   ]
+  },
+  {
+   "id": "la-carta-magna",
+   "title": "La Carta Magna",
+   "desc": "Los barones ingleses obligan al rey Juan sin Tierra a sellar un documento que limita el poder del monarca.",
+   "category": "Edad Media",
+   "year": 1215,
+   "month": 6,
+   "day": 15,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "se-funda-tenochtitlan",
+   "title": "Se funda Tenochtitlan",
+   "desc": "Según la tradición, los mexicas fundan su capital en un islote del lago de Texcoco, donde vieron un águila sobre un nopal.",
+   "category": "Edad Media",
+   "year": 1325,
+   "approx": true,
+   "tags": [
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "la-peste-negra-llega-a-europa",
+   "title": "La Peste Negra llega a Europa",
+   "desc": "La pandemia de peste entra en Europa por los puertos del Mediterráneo y matará a una enorme parte de la población del continente.",
+   "category": "Edad Media",
+   "year": 1347,
+   "tags": [
+    "desastres"
+   ]
+  },
+  {
+   "id": "juana-de-arco-muere-en-la-hoguera",
+   "title": "Juana de Arco muere en la hoguera",
+   "desc": "La joven que lideró a los franceses en la Guerra de los Cien Años es quemada en Ruán tras ser condenada por herejía.",
+   "category": "Edad Media",
+   "year": 1431,
+   "month": 5,
+   "day": 30,
+   "tags": [
+    "guerras",
+    "religion"
+   ]
+  },
+  {
+   "id": "la-caida-de-constantinopla",
+   "title": "La caída de Constantinopla",
+   "desc": "Las tropas otomanas de Mehmed II conquistan la capital bizantina: fin del Imperio romano de Oriente.",
+   "category": "Edad Media",
+   "year": 1453,
+   "month": 5,
+   "day": 29,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "la-biblia-de-gutenberg",
+   "title": "La Biblia de Gutenberg",
+   "desc": "En Maguncia se termina de imprimir el primer gran libro europeo hecho con tipos móviles de metal.",
+   "category": "Edad Media",
+   "year": 1455,
+   "approx": true,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "religion"
+   ]
+  },
+  {
+   "id": "la-toma-de-granada",
+   "title": "La toma de Granada",
+   "desc": "Los Reyes Católicos reciben las llaves de Granada, último reino musulmán de la península ibérica.",
+   "category": "Edad Moderna",
+   "year": 1492,
+   "month": 1,
+   "day": 2,
+   "tags": [
+    "guerras",
+    "religion"
+   ]
+  },
+  {
+   "id": "colon-llega-a-america",
+   "title": "Colón llega a América",
+   "desc": "Tras más de dos meses de navegación, la expedición de Cristóbal Colón desembarca en una isla de las Bahamas.",
+   "category": "Edad Moderna",
+   "year": 1492,
+   "month": 10,
+   "day": 12,
+   "tags": [
+    "exploracion",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "el-tratado-de-tordesillas",
+   "title": "El Tratado de Tordesillas",
+   "desc": "Castilla y Portugal se reparten las tierras por descubrir trazando una línea de polo a polo en el Atlántico.",
+   "category": "Edad Moderna",
+   "year": 1494,
+   "month": 6,
+   "day": 7,
+   "tags": [
+    "politica",
+    "exploracion",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "vasco-da-gama-llega-a-la-india",
+   "title": "Vasco da Gama llega a la India",
+   "desc": "El navegante portugués llega a Calicut tras rodear África: se abre la ruta marítima de Europa a Asia.",
+   "category": "Edad Moderna",
+   "year": 1498,
+   "month": 5,
+   "day": 20,
+   "tags": [
+    "exploracion"
+   ]
+  },
+  {
+   "id": "cabral-llega-a-brasil",
+   "title": "Cabral llega a Brasil",
+   "desc": "La flota portuguesa de Pedro Álvares Cabral avista la costa de lo que hoy es Brasil.",
+   "category": "Edad Moderna",
+   "year": 1500,
+   "month": 4,
+   "day": 22,
+   "tags": [
+    "exploracion",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "miguel-angel-termina-la-boveda-de-la-capilla-six",
+   "title": "Miguel Ángel termina la bóveda de la Capilla Sixtina",
+   "desc": "Después de cuatro años pintando acostado sobre andamios, el artista presenta los frescos de la bóveda vaticana.",
+   "category": "Edad Moderna",
+   "year": 1512,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "lutero-publica-sus-95-tesis",
+   "title": "Lutero publica sus 95 tesis",
+   "desc": "El monje agustino difunde sus críticas a la venta de indulgencias: arranca la Reforma protestante.",
+   "category": "Edad Moderna",
+   "year": 1517,
+   "month": 10,
+   "day": 31,
+   "tags": [
+    "religion"
+   ]
+  },
+  {
+   "id": "muere-leonardo-da-vinci",
+   "title": "Muere Leonardo da Vinci",
+   "desc": "El genio del Renacimiento muere en Francia, en Amboise, al servicio del rey Francisco I.",
+   "category": "Edad Moderna",
+   "year": 1519,
+   "month": 5,
+   "day": 2,
+   "tags": [
+    "arte-y-cultura",
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "cae-tenochtitlan",
+   "title": "Cae Tenochtitlan",
+   "desc": "Tras un largo asedio, Hernán Cortés y sus aliados indígenas toman la capital del Imperio mexica.",
+   "category": "Edad Moderna",
+   "year": 1521,
+   "month": 8,
+   "day": 13,
+   "tags": [
+    "guerras",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "termina-la-primera-vuelta-al-mundo",
+   "title": "Termina la primera vuelta al mundo",
+   "desc": "La nao Victoria, al mando de Juan Sebastián Elcano, regresa a España con 18 sobrevivientes de la expedición de Magallanes.",
+   "category": "Edad Moderna",
+   "year": 1522,
+   "month": 9,
+   "day": 6,
+   "tags": [
+    "exploracion"
+   ]
+  },
+  {
+   "id": "pizarro-captura-a-atahualpa",
+   "title": "Pizarro captura a Atahualpa",
+   "desc": "En Cajamarca, los españoles emboscan y toman prisionero al emperador inca.",
+   "category": "Edad Moderna",
+   "year": 1532,
+   "month": 11,
+   "day": 16,
+   "tags": [
+    "guerras",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "copernico-publica-su-teoria-heliocentrica",
+   "title": "Copérnico publica su teoría heliocéntrica",
+   "desc": "Sale a la luz «Sobre las revoluciones de las esferas celestes», que coloca al Sol en el centro del universo conocido.",
+   "category": "Edad Moderna",
+   "year": 1543,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "espacio"
+   ]
+  },
+  {
+   "id": "isabel-i-es-coronada-reina-de-inglaterra",
+   "title": "Isabel I es coronada reina de Inglaterra",
+   "desc": "La hija de Enrique VIII y Ana Bolena es coronada en la abadía de Westminster. Su reinado será una edad de oro.",
+   "category": "Edad Moderna",
+   "year": 1559,
+   "month": 1,
+   "day": 15,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "la-batalla-de-lepanto",
+   "title": "La batalla de Lepanto",
+   "desc": "La Liga Santa derrota a la flota otomana. Allí pierde la movilidad de una mano un soldado llamado Miguel de Cervantes.",
+   "category": "Edad Moderna",
+   "year": 1571,
+   "month": 10,
+   "day": 7,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "la-masacre-de-san-bartolome",
+   "title": "La masacre de San Bartolomé",
+   "desc": "En París, miles de protestantes hugonotes son asesinados por católicos durante una noche y los días siguientes.",
+   "category": "Edad Moderna",
+   "year": 1572,
+   "month": 8,
+   "day": 24,
+   "tags": [
+    "religion"
+   ]
+  },
+  {
+   "id": "juan-de-garay-funda-buenos-aires",
+   "title": "Juan de Garay funda Buenos Aires",
+   "desc": "Tras el fracaso de un primer asentamiento, Garay funda definitivamente la Ciudad de la Trinidad y Puerto de Santa María de los Buenos Aires.",
+   "category": "Edad Moderna",
+   "year": 1580,
+   "month": 6,
+   "day": 11,
+   "tags": [
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "la-derrota-de-la-armada-invencible",
+   "title": "La derrota de la Armada Invencible",
+   "desc": "La gran flota enviada por Felipe II para invadir Inglaterra es derrotada y dispersada por los ingleses y las tormentas.",
+   "category": "Edad Moderna",
+   "year": 1588,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "el-edicto-de-nantes",
+   "title": "El Edicto de Nantes",
+   "desc": "Enrique IV de Francia concede libertad de culto a los protestantes y pone fin a las guerras de religión.",
+   "category": "Edad Moderna",
+   "year": 1598,
+   "month": 4,
+   "day": 13,
+   "tags": [
+    "religion",
+    "politica"
+   ]
+  },
+  {
+   "id": "muere-isabel-i-de-inglaterra",
+   "title": "Muere Isabel I de Inglaterra",
+   "desc": "Muere la «Reina Virgen» sin descendencia, y la corona pasa a Jacobo VI de Escocia.",
+   "category": "Edad Moderna",
+   "year": 1603,
+   "month": 3,
+   "day": 24,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "se-publica-la-primera-parte-del-quijote",
+   "title": "Se publica la primera parte del Quijote",
+   "desc": "Llega a las librerías de Madrid «El ingenioso hidalgo don Quijote de la Mancha», de Miguel de Cervantes.",
+   "category": "Edad Moderna",
+   "year": 1605,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "la-conspiracion-de-la-polvora",
+   "title": "La Conspiración de la Pólvora",
+   "desc": "Se descubre a Guy Fawkes custodiando barriles de pólvora bajo el Parlamento inglés para volar al rey Jacobo I.",
+   "category": "Edad Moderna",
+   "year": 1605,
+   "month": 11,
+   "day": 5,
+   "tags": [
+    "politica",
+    "religion"
+   ]
+  },
+  {
+   "id": "se-funda-jamestown",
+   "title": "Se funda Jamestown",
+   "desc": "Colonos ingleses establecen en Virginia el primer asentamiento inglés permanente en América del Norte.",
+   "category": "Edad Moderna",
+   "year": 1607,
+   "month": 5,
+   "tags": [
+    "exploracion"
+   ]
+  },
+  {
+   "id": "galileo-descubre-las-lunas-de-jupiter",
+   "title": "Galileo descubre las lunas de Júpiter",
+   "desc": "Apuntando su telescopio al cielo, Galileo observa cuatro «estrellas» que giran alrededor de Júpiter.",
+   "category": "Edad Moderna",
+   "year": 1610,
+   "month": 1,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "espacio"
+   ]
+  },
+  {
+   "id": "galileo-es-condenado-por-la-inquisicion",
+   "title": "Galileo es condenado por la Inquisición",
+   "desc": "El astrónomo es obligado a abjurar de la idea de que la Tierra gira alrededor del Sol.",
+   "category": "Edad Moderna",
+   "year": 1633,
+   "month": 6,
+   "day": 22,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "religion"
+   ]
+  },
+  {
+   "id": "la-paz-de-westfalia",
+   "title": "La Paz de Westfalia",
+   "desc": "Se firman los tratados que terminan con la Guerra de los Treinta Años y sientan las bases del sistema de Estados soberanos.",
+   "category": "Edad Moderna",
+   "year": 1648,
+   "month": 10,
+   "tags": [
+    "guerras",
+    "politica"
+   ]
+  },
+  {
+   "id": "ejecutan-a-carlos-i-de-inglaterra",
+   "title": "Ejecutan a Carlos I de Inglaterra",
+   "desc": "Tras perder la guerra civil contra el Parlamento, el rey es decapitado en Londres.",
+   "category": "Edad Moderna",
+   "year": 1649,
+   "month": 1,
+   "day": 30,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "el-gran-incendio-de-londres",
+   "title": "El gran incendio de Londres",
+   "desc": "Un fuego iniciado en una panadería de Pudding Lane arrasa durante días el centro de la ciudad.",
+   "category": "Edad Moderna",
+   "year": 1666,
+   "month": 9,
+   "day": 2,
+   "tags": [
+    "desastres"
+   ]
+  },
+  {
+   "id": "newton-publica-los-principia",
+   "title": "Newton publica los Principia",
+   "desc": "Isaac Newton presenta sus leyes del movimiento y la ley de gravitación universal.",
+   "category": "Edad Moderna",
+   "year": 1687,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "el-terremoto-de-lisboa",
+   "title": "El terremoto de Lisboa",
+   "desc": "En el día de Todos los Santos, un terremoto, un tsunami y varios incendios destruyen la capital portuguesa.",
+   "category": "Edad Moderna",
+   "year": 1755,
+   "month": 11,
+   "day": 1,
+   "tags": [
+    "desastres"
+   ]
+  },
+  {
+   "id": "cook-llega-a-botany-bay",
+   "title": "Cook llega a Botany Bay",
+   "desc": "La expedición del capitán James Cook desembarca por primera vez en la costa este de Australia.",
+   "category": "Edad Moderna",
+   "year": 1770,
+   "month": 4,
+   "day": 29,
+   "tags": [
+    "exploracion"
+   ]
+  },
+  {
+   "id": "la-declaracion-de-independencia-de-ee-uu",
+   "title": "La Declaración de Independencia de EE. UU.",
+   "desc": "Las trece colonias británicas de América del Norte aprueban la declaración redactada principalmente por Thomas Jefferson.",
+   "category": "Edad Moderna",
+   "year": 1776,
+   "month": 7,
+   "day": 4,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "el-primer-vuelo-tripulado-en-globo",
+   "title": "El primer vuelo tripulado en globo",
+   "desc": "En París, dos hombres vuelan en un globo de aire caliente de los hermanos Montgolfier.",
+   "category": "Edad Moderna",
+   "year": 1783,
+   "month": 11,
+   "day": 21,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "la-primera-flota-llega-a-sidney",
+   "title": "La Primera Flota llega a Sídney",
+   "desc": "Los barcos británicos con colonos y convictos se establecen en Port Jackson. Hoy es el Día de Australia.",
+   "category": "Edad Moderna",
+   "year": 1788,
+   "month": 1,
+   "day": 26,
+   "tags": [
+    "exploracion"
+   ]
+  },
+  {
+   "id": "la-toma-de-la-bastilla",
+   "title": "La toma de la Bastilla",
+   "desc": "El pueblo de París asalta la fortaleza-prisión: es el símbolo del inicio de la Revolución francesa.",
+   "category": "Edad Moderna",
+   "year": 1789,
+   "month": 7,
+   "day": 14,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "muere-mozart",
+   "title": "Muere Mozart",
+   "desc": "El compositor muere en Viena con 35 años, dejando inconcluso su Réquiem.",
+   "category": "Edad Moderna",
+   "year": 1791,
+   "month": 12,
+   "day": 5,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "ejecutan-a-luis-xvi",
+   "title": "Ejecutan a Luis XVI",
+   "desc": "El rey de Francia es guillotinado en la plaza de la Revolución de París.",
+   "category": "Edad Moderna",
+   "year": 1793,
+   "month": 1,
+   "day": 21,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "la-primera-vacuna",
+   "title": "La primera vacuna",
+   "desc": "Edward Jenner inocula a un niño con material de viruela bovina para protegerlo de la viruela.",
+   "category": "Edad Moderna",
+   "year": 1796,
+   "month": 5,
+   "day": 14,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "se-encuentra-la-piedra-de-rosetta",
+   "title": "Se encuentra la piedra de Rosetta",
+   "desc": "Soldados franceses hallan en Egipto la piedra que permitirá descifrar los jeroglíficos.",
+   "category": "Edad Moderna",
+   "year": 1799,
+   "month": 7,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "la-independencia-de-haiti",
+   "title": "La independencia de Haití",
+   "desc": "Tras una revolución de esclavos, Haití se convierte en el primer país independiente de América Latina.",
+   "category": "Siglo XIX",
+   "year": 1804,
+   "month": 1,
+   "day": 1,
+   "tags": [
+    "politica",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "napoleon-es-coronado-emperador",
+   "title": "Napoleón es coronado emperador",
+   "desc": "En la catedral de Notre Dame, Napoleón Bonaparte se coloca él mismo la corona ante el papa.",
+   "category": "Siglo XIX",
+   "year": 1804,
+   "month": 12,
+   "day": 2,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "la-batalla-de-trafalgar",
+   "title": "La batalla de Trafalgar",
+   "desc": "La flota británica de Nelson derrota a la franco-española frente a Cádiz. Nelson muere en el combate.",
+   "category": "Siglo XIX",
+   "year": 1805,
+   "month": 10,
+   "day": 21,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "la-revolucion-de-mayo",
+   "title": "La Revolución de Mayo",
+   "desc": "En Buenos Aires se forma la Primera Junta, el primer gobierno patrio del Río de la Plata.",
+   "category": "Siglo XIX",
+   "year": 1810,
+   "month": 5,
+   "day": 25,
+   "tags": [
+    "politica",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "el-grito-de-dolores",
+   "title": "El Grito de Dolores",
+   "desc": "El cura Miguel Hidalgo llama al pueblo a levantarse: comienza la guerra de independencia de México.",
+   "category": "Siglo XIX",
+   "year": 1810,
+   "month": 9,
+   "day": 16,
+   "tags": [
+    "politica",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "la-batalla-de-waterloo",
+   "title": "La batalla de Waterloo",
+   "desc": "Napoleón sufre su derrota definitiva ante los ejércitos de Wellington y Blücher en Bélgica.",
+   "category": "Siglo XIX",
+   "year": 1815,
+   "month": 6,
+   "day": 18,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "la-declaracion-de-independencia-argentina",
+   "title": "La Declaración de Independencia argentina",
+   "desc": "El Congreso reunido en Tucumán declara la independencia de las Provincias Unidas en Sudamérica.",
+   "category": "Siglo XIX",
+   "year": 1816,
+   "month": 7,
+   "day": 9,
+   "tags": [
+    "politica",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "la-batalla-de-chacabuco",
+   "title": "La batalla de Chacabuco",
+   "desc": "Tras cruzar los Andes, el Ejército de San Martín derrota a los realistas en Chile.",
+   "category": "Siglo XIX",
+   "year": 1817,
+   "month": 2,
+   "day": 12,
+   "tags": [
+    "guerras",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "la-batalla-de-boyaca",
+   "title": "La batalla de Boyacá",
+   "desc": "Simón Bolívar derrota a los realistas y asegura la independencia de la Nueva Granada.",
+   "category": "Siglo XIX",
+   "year": 1819,
+   "month": 8,
+   "day": 7,
+   "tags": [
+    "guerras",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "la-batalla-de-pichincha",
+   "title": "La batalla de Pichincha",
+   "desc": "Antonio José de Sucre vence en las laderas del volcán, sellando la independencia de Quito.",
+   "category": "Siglo XIX",
+   "year": 1822,
+   "month": 5,
+   "day": 24,
+   "tags": [
+    "guerras",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "la-independencia-de-brasil",
+   "title": "La independencia de Brasil",
+   "desc": "A orillas del arroyo Ipiranga, el príncipe Pedro proclama «¡Independencia o muerte!».",
+   "category": "Siglo XIX",
+   "year": 1822,
+   "month": 9,
+   "day": 7,
+   "tags": [
+    "politica",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "se-estrena-la-novena-sinfonia-de-beethoven",
+   "title": "Se estrena la Novena Sinfonía de Beethoven",
+   "desc": "En Viena suena por primera vez la sinfonía con la «Oda a la alegría». Beethoven, ya sordo, no oye los aplausos.",
+   "category": "Siglo XIX",
+   "year": 1824,
+   "month": 5,
+   "day": 7,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "la-batalla-de-ayacucho",
+   "title": "La batalla de Ayacucho",
+   "desc": "Sucre derrota al último gran ejército realista en Perú y sella la independencia de Sudamérica.",
+   "category": "Siglo XIX",
+   "year": 1824,
+   "month": 12,
+   "day": 9,
+   "tags": [
+    "guerras",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "se-inaugura-el-ferrocarril-liverpool-manchester",
+   "title": "Se inaugura el ferrocarril Liverpool–Mánchester",
+   "desc": "Abre la primera línea de pasajeros con trenes a vapor y horarios regulares.",
+   "category": "Siglo XIX",
+   "year": 1830,
+   "month": 9,
+   "day": 15,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "economia"
+   ]
+  },
+  {
+   "id": "darwin-llega-a-las-galapagos",
+   "title": "Darwin llega a las Galápagos",
+   "desc": "El Beagle arriba a las islas donde el joven naturalista observará los pinzones y tortugas que inspirarán su teoría.",
+   "category": "Siglo XIX",
+   "year": 1835,
+   "month": 9,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "exploracion"
+   ]
+  },
+  {
+   "id": "se-presenta-el-daguerrotipo",
+   "title": "Se presenta el daguerrotipo",
+   "desc": "Francia hace público el procedimiento fotográfico de Louis Daguerre y lo regala al mundo.",
+   "category": "Siglo XIX",
+   "year": 1839,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "el-primer-telegrama-de-morse",
+   "title": "El primer telegrama de Morse",
+   "desc": "Samuel Morse envía de Washington a Baltimore el mensaje «What hath God wrought».",
+   "category": "Siglo XIX",
+   "year": 1844,
+   "month": 5,
+   "day": 24,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "se-encuentra-oro-en-california",
+   "title": "Se encuentra oro en California",
+   "desc": "James Marshall halla pepitas de oro en el aserradero de Sutter: comienza la fiebre del oro.",
+   "category": "Siglo XIX",
+   "year": 1848,
+   "month": 1,
+   "day": 24,
+   "tags": [
+    "economia"
+   ]
+  },
+  {
+   "id": "el-manifiesto-comunista",
+   "title": "El Manifiesto Comunista",
+   "desc": "Marx y Engels publican en Londres el panfleto que termina con «¡Proletarios de todos los países, uníos!».",
+   "category": "Siglo XIX",
+   "year": 1848,
+   "month": 2,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "el-origen-de-las-especies",
+   "title": "«El origen de las especies»",
+   "desc": "Charles Darwin publica su teoría de la evolución por selección natural. La primera edición se agota el mismo día.",
+   "category": "Siglo XIX",
+   "year": 1859,
+   "month": 11,
+   "day": 24,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "se-proclama-el-reino-de-italia",
+   "title": "Se proclama el Reino de Italia",
+   "desc": "Víctor Manuel II es proclamado rey de una Italia unificada.",
+   "category": "Siglo XIX",
+   "year": 1861,
+   "month": 3,
+   "day": 17,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "comienza-la-guerra-de-secesion",
+   "title": "Comienza la Guerra de Secesión",
+   "desc": "Las tropas confederadas atacan Fort Sumter, en Carolina del Sur: estalla la guerra civil estadounidense.",
+   "category": "Siglo XIX",
+   "year": 1861,
+   "month": 4,
+   "day": 12,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "la-batalla-de-gettysburg",
+   "title": "La batalla de Gettysburg",
+   "desc": "Durante tres días se libra la batalla más sangrienta de la guerra civil de EE. UU.; meses después Lincoln dará allí un famoso discurso.",
+   "category": "Siglo XIX",
+   "year": 1863,
+   "month": 7,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "asesinan-a-abraham-lincoln",
+   "title": "Asesinan a Abraham Lincoln",
+   "desc": "El presidente recibe un disparo mientras ve una obra en el Teatro Ford de Washington.",
+   "category": "Siglo XIX",
+   "year": 1865,
+   "month": 4,
+   "day": 14,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "ee-uu-abole-la-esclavitud",
+   "title": "EE. UU. abole la esclavitud",
+   "desc": "Se ratifica la Decimotercera Enmienda de la Constitución, que prohíbe la esclavitud.",
+   "category": "Siglo XIX",
+   "year": 1865,
+   "month": 12,
+   "day": 6,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "se-inaugura-el-canal-de-suez",
+   "title": "Se inaugura el canal de Suez",
+   "desc": "Se abre la vía que une el Mediterráneo con el mar Rojo, acortando enormemente el viaje entre Europa y Asia.",
+   "category": "Siglo XIX",
+   "year": 1869,
+   "month": 11,
+   "day": 17,
+   "tags": [
+    "economia"
+   ]
+  },
+  {
+   "id": "se-proclama-el-imperio-aleman",
+   "title": "Se proclama el Imperio alemán",
+   "desc": "En el Salón de los Espejos de Versalles, Guillermo I es proclamado emperador de una Alemania unificada.",
+   "category": "Siglo XIX",
+   "year": 1871,
+   "month": 1,
+   "day": 18,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "la-comuna-de-paris",
+   "title": "La Comuna de París",
+   "desc": "Los parisinos se rebelan y establecen un gobierno revolucionario que durará poco más de dos meses.",
+   "category": "Siglo XIX",
+   "year": 1871,
+   "month": 3,
+   "day": 18,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "bell-patenta-el-telefono",
+   "title": "Bell patenta el teléfono",
+   "desc": "Alexander Graham Bell obtiene la patente de un aparato para transmitir la voz por cables.",
+   "category": "Siglo XIX",
+   "year": 1876,
+   "month": 3,
+   "day": 7,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "edison-patenta-la-lampara-incandescente",
+   "title": "Edison patenta la lámpara incandescente",
+   "desc": "Thomas Edison obtiene la patente de su bombilla eléctrica con filamento de carbón.",
+   "category": "Siglo XIX",
+   "year": 1880,
+   "month": 1,
+   "day": 27,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "la-erupcion-del-krakatoa",
+   "title": "La erupción del Krakatoa",
+   "desc": "La explosión del volcán indonesio se oye a miles de kilómetros y provoca tsunamis devastadores.",
+   "category": "Siglo XIX",
+   "year": 1883,
+   "month": 8,
+   "day": 27,
+   "tags": [
+    "desastres"
+   ]
+  },
+  {
+   "id": "se-inaugura-la-estatua-de-la-libertad",
+   "title": "Se inaugura la Estatua de la Libertad",
+   "desc": "Regalo de Francia, la estatua es dedicada en la bahía de Nueva York.",
+   "category": "Siglo XIX",
+   "year": 1886,
+   "month": 10,
+   "day": 28,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "brasil-abole-la-esclavitud",
+   "title": "Brasil abole la esclavitud",
+   "desc": "La princesa Isabel firma la Ley Áurea: Brasil es el último país de América en abolir la esclavitud.",
+   "category": "Siglo XIX",
+   "year": 1888,
+   "month": 5,
+   "day": 13,
+   "tags": [
+    "politica",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "se-termina-la-torre-eiffel",
+   "title": "Se termina la Torre Eiffel",
+   "desc": "Concluye en París la torre de hierro construida para la Exposición Universal. Muchos artistas la consideraban horrible.",
+   "category": "Siglo XIX",
+   "year": 1889,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "r-ntgen-descubre-los-rayos-x",
+   "title": "Röntgen descubre los rayos X",
+   "desc": "Experimentando con tubos de rayos catódicos, Wilhelm Röntgen descubre una radiación capaz de atravesar el cuerpo.",
+   "category": "Siglo XIX",
+   "year": 1895,
+   "month": 11,
+   "day": 8,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "la-primera-funcion-de-cine",
+   "title": "La primera función de cine",
+   "desc": "Los hermanos Lumière realizan en un café de París la primera proyección pública y paga de su cinematógrafo.",
+   "category": "Siglo XIX",
+   "year": 1895,
+   "month": 12,
+   "day": 28,
+   "tags": [
+    "arte-y-cultura",
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "los-primeros-juegos-olimpicos-modernos",
+   "title": "Los primeros Juegos Olímpicos modernos",
+   "desc": "Atenas inaugura los Juegos impulsados por Pierre de Coubertin.",
+   "category": "Siglo XIX",
+   "year": 1896,
+   "month": 4,
+   "day": 6,
+   "tags": [
+    "deportes"
+   ]
+  },
+  {
+   "id": "muere-la-reina-victoria",
+   "title": "Muere la reina Victoria",
+   "desc": "Termina el largo reinado de la soberana que dio nombre a toda una época del Reino Unido.",
+   "category": "Siglo XX",
+   "year": 1901,
+   "month": 1,
+   "day": 22,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "se-entregan-los-primeros-premios-nobel",
+   "title": "Se entregan los primeros Premios Nobel",
+   "desc": "Se otorgan por primera vez los premios creados por el testamento del inventor de la dinamita.",
+   "category": "Siglo XX",
+   "year": 1901,
+   "month": 12,
+   "day": 10,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "el-primer-vuelo-de-los-hermanos-wright",
+   "title": "El primer vuelo de los hermanos Wright",
+   "desc": "En Kitty Hawk, Carolina del Norte, el Flyer realiza el primer vuelo controlado de un avión a motor: dura 12 segundos.",
+   "category": "Siglo XX",
+   "year": 1903,
+   "month": 12,
+   "day": 17,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "el-ano-milagroso-de-einstein",
+   "title": "El «año milagroso» de Einstein",
+   "desc": "Un joven empleado de la oficina de patentes de Berna publica cuatro artículos, entre ellos la relatividad especial.",
+   "category": "Siglo XX",
+   "year": 1905,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "el-terremoto-de-san-francisco",
+   "title": "El terremoto de San Francisco",
+   "desc": "Un sismo y los incendios posteriores destruyen gran parte de la ciudad californiana.",
+   "category": "Siglo XX",
+   "year": 1906,
+   "month": 4,
+   "day": 18,
+   "tags": [
+    "desastres"
+   ]
+  },
+  {
+   "id": "el-evento-de-tunguska",
+   "title": "El evento de Tunguska",
+   "desc": "Una enorme explosión en el aire, probablemente de un meteoroide, derriba millones de árboles en Siberia.",
+   "category": "Siglo XX",
+   "year": 1908,
+   "month": 6,
+   "day": 30,
+   "tags": [
+    "desastres",
+    "espacio"
+   ]
+  },
+  {
+   "id": "sale-a-la-venta-el-ford-modelo-t",
+   "title": "Sale a la venta el Ford Modelo T",
+   "desc": "Ford presenta el auto que, gracias a la producción en serie, pondrá a millones de personas sobre ruedas.",
+   "category": "Siglo XX",
+   "year": 1908,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "economia"
+   ]
+  },
+  {
+   "id": "marie-curie-gana-su-segundo-nobel",
+   "title": "Marie Curie gana su segundo Nobel",
+   "desc": "La científica recibe el Nobel de Química y se convierte en la primera persona en ganar dos premios Nobel.",
+   "category": "Siglo XX",
+   "year": 1911,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "bingham-llega-a-machu-picchu",
+   "title": "Bingham llega a Machu Picchu",
+   "desc": "Guiado por campesinos locales, el explorador estadounidense llega a la ciudadela inca y la da a conocer al mundo.",
+   "category": "Siglo XX",
+   "year": 1911,
+   "month": 7,
+   "day": 24,
+   "tags": [
+    "exploracion",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "roban-la-mona-lisa",
+   "title": "Roban la Mona Lisa",
+   "desc": "Un empleado italiano se lleva el cuadro de Leonardo del Louvre escondido bajo su ropa. Tardarán más de dos años en recuperarlo.",
+   "category": "Siglo XX",
+   "year": 1911,
+   "month": 8,
+   "day": 21,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "amundsen-llega-al-polo-sur",
+   "title": "Amundsen llega al Polo Sur",
+   "desc": "La expedición noruega de Roald Amundsen es la primera en alcanzar el Polo Sur, adelantándose a la de Scott.",
+   "category": "Siglo XX",
+   "year": 1911,
+   "month": 12,
+   "day": 14,
+   "tags": [
+    "exploracion"
+   ]
+  },
+  {
+   "id": "la-ley-saenz-pena",
+   "title": "La Ley Sáenz Peña",
+   "desc": "Argentina establece el voto secreto y obligatorio para los varones.",
+   "category": "Siglo XX",
+   "year": 1912,
+   "tags": [
+    "politica",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "se-hunde-el-titanic",
+   "title": "Se hunde el Titanic",
+   "desc": "El transatlántico «insumergible» se hunde en su viaje inaugural tras chocar con un iceberg.",
+   "category": "Siglo XX",
+   "year": 1912,
+   "month": 4,
+   "day": 15,
+   "tags": [
+    "desastres"
+   ]
+  },
+  {
+   "id": "asesinan-a-francisco-fernando",
+   "title": "Asesinan a Francisco Fernando",
+   "desc": "El heredero austrohúngaro es asesinado en Sarajevo: el hecho desencadena la Primera Guerra Mundial.",
+   "category": "Siglo XX",
+   "year": 1914,
+   "month": 6,
+   "day": 28,
+   "tags": [
+    "politica",
+    "guerras"
+   ]
+  },
+  {
+   "id": "se-inaugura-el-canal-de-panama",
+   "title": "Se inaugura el canal de Panamá",
+   "desc": "El vapor Ancón realiza el primer cruce oficial entre el Atlántico y el Pacífico por el nuevo canal.",
+   "category": "Siglo XX",
+   "year": 1914,
+   "month": 8,
+   "day": 15,
+   "tags": [
+    "economia",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "la-revolucion-de-octubre",
+   "title": "La Revolución de Octubre",
+   "desc": "Los bolcheviques de Lenin toman el Palacio de Invierno en Petrogrado y se hacen con el poder en Rusia.",
+   "category": "Siglo XX",
+   "year": 1917,
+   "month": 11,
+   "day": 7,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "el-armisticio-de-la-primera-guerra-mundial",
+   "title": "El armisticio de la Primera Guerra Mundial",
+   "desc": "A las once de la mañana del día once del mes once, callan las armas en el frente occidental.",
+   "category": "Siglo XX",
+   "year": 1918,
+   "month": 11,
+   "day": 11,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "el-tratado-de-versalles",
+   "title": "El Tratado de Versalles",
+   "desc": "Las potencias vencedoras y Alemania firman la paz que pone fin formalmente a la Gran Guerra.",
+   "category": "Siglo XX",
+   "year": 1919,
+   "month": 6,
+   "day": 28,
+   "tags": [
+    "guerras",
+    "politica"
+   ]
+  },
+  {
+   "id": "se-descubre-la-tumba-de-tutankamon",
+   "title": "Se descubre la tumba de Tutankamón",
+   "desc": "Howard Carter encuentra en el Valle de los Reyes la tumba casi intacta del joven faraón.",
+   "category": "Siglo XX",
+   "year": 1922,
+   "month": 11,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "lindbergh-cruza-el-atlantico",
+   "title": "Lindbergh cruza el Atlántico",
+   "desc": "Charles Lindbergh aterriza en París tras el primer vuelo en solitario y sin escalas desde Nueva York.",
+   "category": "Siglo XX",
+   "year": 1927,
+   "month": 5,
+   "day": 21,
+   "tags": [
+    "exploracion",
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "fleming-descubre-la-penicilina",
+   "title": "Fleming descubre la penicilina",
+   "desc": "Al volver de vacaciones, Alexander Fleming nota que un moho ha matado las bacterias de una de sus placas.",
+   "category": "Siglo XX",
+   "year": 1928,
+   "month": 9,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "el-crac-de-wall-street",
+   "title": "El crac de Wall Street",
+   "desc": "En el «martes negro» la Bolsa de Nueva York se desploma: comienza la Gran Depresión.",
+   "category": "Siglo XX",
+   "year": 1929,
+   "month": 10,
+   "day": 29,
+   "tags": [
+    "economia"
+   ]
+  },
+  {
+   "id": "gandhi-inicia-la-marcha-de-la-sal",
+   "title": "Gandhi inicia la Marcha de la Sal",
+   "desc": "Gandhi parte a pie hacia el mar para producir sal en desafío al monopolio británico.",
+   "category": "Siglo XX",
+   "year": 1930,
+   "month": 3,
+   "day": 12,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "la-final-del-primer-mundial-de-futbol",
+   "title": "La final del primer Mundial de fútbol",
+   "desc": "En el estadio Centenario de Montevideo, Uruguay vence 4 a 2 a la Argentina.",
+   "category": "Siglo XX",
+   "year": 1930,
+   "month": 7,
+   "day": 30,
+   "tags": [
+    "deportes",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "hitler-llega-al-poder",
+   "title": "Hitler llega al poder",
+   "desc": "El presidente Hindenburg nombra canciller de Alemania al líder del partido nazi.",
+   "category": "Siglo XX",
+   "year": 1933,
+   "month": 1,
+   "day": 30,
+   "tags": [
+    "politica",
+    "segunda-guerra-mundial"
+   ]
+  },
+  {
+   "id": "comienza-la-larga-marcha",
+   "title": "Comienza la Larga Marcha",
+   "desc": "Los comunistas chinos inician una retirada de miles de kilómetros que convertirá a Mao Zedong en su líder.",
+   "category": "Siglo XX",
+   "year": 1934,
+   "month": 10,
+   "tags": [
+    "guerras",
+    "politica"
+   ]
+  },
+  {
+   "id": "comienza-la-guerra-civil-espanola",
+   "title": "Comienza la Guerra Civil española",
+   "desc": "Un golpe militar contra la Segunda República fracasa en parte del país y desemboca en una guerra civil.",
+   "category": "Siglo XX",
+   "year": 1936,
+   "month": 7,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "el-desastre-del-hindenburg",
+   "title": "El desastre del Hindenburg",
+   "desc": "El gran dirigible alemán se incendia al intentar aterrizar en Nueva Jersey, en una escena filmada en directo.",
+   "category": "Siglo XX",
+   "year": 1937,
+   "month": 5,
+   "day": 6,
+   "tags": [
+    "desastres"
+   ]
+  },
+  {
+   "id": "alemania-invade-polonia",
+   "title": "Alemania invade Polonia",
+   "desc": "La invasión alemana de Polonia desata la Segunda Guerra Mundial.",
+   "category": "Siglo XX",
+   "year": 1939,
+   "month": 9,
+   "day": 1,
+   "tags": [
+    "guerras",
+    "segunda-guerra-mundial"
+   ]
+  },
+  {
+   "id": "el-ataque-a-pearl-harbor",
+   "title": "El ataque a Pearl Harbor",
+   "desc": "Aviones japoneses atacan por sorpresa la flota estadounidense en Hawái. EE. UU. entra en la guerra.",
+   "category": "Siglo XX",
+   "year": 1941,
+   "month": 12,
+   "day": 7,
+   "tags": [
+    "guerras",
+    "segunda-guerra-mundial"
+   ]
+  },
+  {
+   "id": "el-dia-d",
+   "title": "El Día D",
+   "desc": "Las tropas aliadas desembarcan en las playas de Normandía en la mayor invasión anfibia de la historia.",
+   "category": "Siglo XX",
+   "year": 1944,
+   "month": 6,
+   "day": 6,
+   "tags": [
+    "guerras",
+    "segunda-guerra-mundial"
+   ]
+  },
+  {
+   "id": "termina-la-guerra-en-europa",
+   "title": "Termina la guerra en Europa",
+   "desc": "Entra en vigor la rendición incondicional de Alemania: es el Día de la Victoria en Europa.",
+   "category": "Siglo XX",
+   "year": 1945,
+   "month": 5,
+   "day": 8,
+   "tags": [
+    "guerras",
+    "segunda-guerra-mundial"
+   ]
+  },
+  {
+   "id": "la-bomba-atomica-sobre-hiroshima",
+   "title": "La bomba atómica sobre Hiroshima",
+   "desc": "Un bombardero estadounidense lanza la primera bomba atómica usada en una guerra sobre la ciudad japonesa.",
+   "category": "Siglo XX",
+   "year": 1945,
+   "month": 8,
+   "day": 6,
+   "tags": [
+    "guerras",
+    "segunda-guerra-mundial"
+   ]
+  },
+  {
+   "id": "el-17-de-octubre",
+   "title": "El 17 de octubre",
+   "desc": "Una multitud de trabajadores llena la Plaza de Mayo para exigir la liberación del coronel Juan Domingo Perón.",
+   "category": "Siglo XX",
+   "year": 1945,
+   "month": 10,
+   "day": 17,
+   "tags": [
+    "politica",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "nace-la-onu",
+   "title": "Nace la ONU",
+   "desc": "Entra en vigor la Carta de las Naciones Unidas, firmada por las potencias tras la Segunda Guerra Mundial.",
+   "category": "Siglo XX",
+   "year": 1945,
+   "month": 10,
+   "day": 24,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "peron-asume-su-primera-presidencia",
+   "title": "Perón asume su primera presidencia",
+   "desc": "Juan Domingo Perón jura como presidente de la Nación Argentina.",
+   "category": "Siglo XX",
+   "year": 1946,
+   "month": 6,
+   "day": 4,
+   "tags": [
+    "politica",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "la-independencia-de-la-india",
+   "title": "La independencia de la India",
+   "desc": "A medianoche, la India se independiza del Imperio británico, al mismo tiempo que se crea Pakistán.",
+   "category": "Siglo XX",
+   "year": 1947,
+   "month": 8,
+   "day": 15,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "se-promulga-el-voto-femenino-en-argentina",
+   "title": "Se promulga el voto femenino en Argentina",
+   "desc": "En un acto en Plaza de Mayo junto a Eva Perón, se promulga la ley que da a las mujeres el derecho a votar.",
+   "category": "Siglo XX",
+   "year": 1947,
+   "month": 9,
+   "day": 23,
+   "tags": [
+    "politica",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "asesinan-a-gandhi",
+   "title": "Asesinan a Gandhi",
+   "desc": "El líder de la independencia india es asesinado a tiros en Nueva Delhi por un nacionalista hindú.",
+   "category": "Siglo XX",
+   "year": 1948,
+   "month": 1,
+   "day": 30,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "se-proclama-el-estado-de-israel",
+   "title": "Se proclama el Estado de Israel",
+   "desc": "David Ben-Gurión lee en Tel Aviv la declaración de independencia del nuevo Estado.",
+   "category": "Siglo XX",
+   "year": 1948,
+   "month": 5,
+   "day": 14,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "la-declaracion-universal-de-los-derechos-humanos",
+   "title": "La Declaración Universal de los Derechos Humanos",
+   "desc": "La Asamblea General de la ONU aprueba en París el documento que proclama derechos básicos para todas las personas.",
+   "category": "Siglo XX",
+   "year": 1948,
+   "month": 12,
+   "day": 10,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "mao-proclama-la-republica-popular-china",
+   "title": "Mao proclama la República Popular China",
+   "desc": "Desde la puerta de Tiananmén, Mao Zedong anuncia el nacimiento de la China comunista.",
+   "category": "Siglo XX",
+   "year": 1949,
+   "month": 10,
+   "day": 1,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "el-maracanazo",
+   "title": "El Maracanazo",
+   "desc": "Uruguay le gana 2 a 1 a Brasil en el Maracaná y se consagra campeón del mundo ante casi 200.000 personas.",
+   "category": "Siglo XX",
+   "year": 1950,
+   "month": 7,
+   "day": 16,
+   "tags": [
+    "deportes",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "muere-eva-peron",
+   "title": "Muere Eva Perón",
+   "desc": "Evita muere de cáncer a los 33 años. Millones de personas despiden sus restos.",
+   "category": "Siglo XX",
+   "year": 1952,
+   "month": 7,
+   "day": 26,
+   "tags": [
+    "politica",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "se-publica-la-estructura-del-adn",
+   "title": "Se publica la estructura del ADN",
+   "desc": "Watson y Crick describen en la revista Nature la doble hélice del ADN.",
+   "category": "Siglo XX",
+   "year": 1953,
+   "month": 4,
+   "day": 25,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "primeros-en-la-cima-del-everest",
+   "title": "Primeros en la cima del Everest",
+   "desc": "Edmund Hillary y Tenzing Norgay alcanzan la cumbre de la montaña más alta del mundo.",
+   "category": "Siglo XX",
+   "year": 1953,
+   "month": 5,
+   "day": 29,
+   "tags": [
+    "exploracion"
+   ]
+  },
+  {
+   "id": "el-lanzamiento-del-sputnik",
+   "title": "El lanzamiento del Sputnik",
+   "desc": "La Unión Soviética pone en órbita el primer satélite artificial: comienza la carrera espacial.",
+   "category": "Siglo XX",
+   "year": 1957,
+   "month": 10,
+   "day": 4,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "espacio"
+   ]
+  },
+  {
+   "id": "triunfa-la-revolucion-cubana",
+   "title": "Triunfa la Revolución cubana",
+   "desc": "El dictador Fulgencio Batista huye de Cuba y los guerrilleros de Fidel Castro toman el poder.",
+   "category": "Siglo XX",
+   "year": 1959,
+   "month": 1,
+   "day": 1,
+   "tags": [
+    "politica",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "yuri-gagarin-el-primer-hombre-en-el-espacio",
+   "title": "Yuri Gagarin, el primer hombre en el espacio",
+   "desc": "A bordo de la Vostok 1, el cosmonauta soviético da una vuelta completa a la Tierra.",
+   "category": "Siglo XX",
+   "year": 1961,
+   "month": 4,
+   "day": 12,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "espacio"
+   ]
+  },
+  {
+   "id": "se-levanta-el-muro-de-berlin",
+   "title": "Se levanta el Muro de Berlín",
+   "desc": "De la noche a la mañana, la Alemania Oriental cierra la frontera y empieza a dividir Berlín con alambre y hormigón.",
+   "category": "Siglo XX",
+   "year": 1961,
+   "month": 8,
+   "day": 13,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "la-crisis-de-los-misiles-en-cuba",
+   "title": "La crisis de los misiles en Cuba",
+   "desc": "EE. UU. y la URSS están al borde de una guerra nuclear por los misiles soviéticos instalados en Cuba.",
+   "category": "Siglo XX",
+   "year": 1962,
+   "month": 10,
+   "tags": [
+    "guerras",
+    "politica",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "i-have-a-dream",
+   "title": "«I have a dream»",
+   "desc": "Martin Luther King pronuncia su famoso discurso ante una multitud en la Marcha sobre Washington.",
+   "category": "Siglo XX",
+   "year": 1963,
+   "month": 8,
+   "day": 28,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "asesinan-a-john-f-kennedy",
+   "title": "Asesinan a John F. Kennedy",
+   "desc": "El presidente de EE. UU. es asesinado a tiros mientras recorre Dallas en un auto descapotable.",
+   "category": "Siglo XX",
+   "year": 1963,
+   "month": 11,
+   "day": 22,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "los-beatles-en-el-show-de-ed-sullivan",
+   "title": "Los Beatles en el show de Ed Sullivan",
+   "desc": "Unos 73 millones de estadounidenses ven a los Beatles en televisión: estalla la «beatlemanía» en EE. UU.",
+   "category": "Siglo XX",
+   "year": 1964,
+   "month": 2,
+   "day": 9,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "el-primer-trasplante-de-corazon",
+   "title": "El primer trasplante de corazón",
+   "desc": "En Ciudad del Cabo, el cirujano Christiaan Barnard realiza el primer trasplante de corazón entre humanos.",
+   "category": "Siglo XX",
+   "year": 1967,
+   "month": 12,
+   "day": 3,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "el-mayo-frances",
+   "title": "El Mayo francés",
+   "desc": "Estudiantes y obreros paralizan Francia con protestas, barricadas y una huelga general.",
+   "category": "Siglo XX",
+   "year": 1968,
+   "month": 5,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "el-hombre-llega-a-la-luna",
+   "title": "El hombre llega a la Luna",
+   "desc": "Neil Armstrong y Buzz Aldrin, de la misión Apolo 11, caminan sobre la superficie lunar.",
+   "category": "Siglo XX",
+   "year": 1969,
+   "month": 7,
+   "day": 20,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "espacio",
+    "exploracion"
+   ]
+  },
+  {
+   "id": "comienza-woodstock",
+   "title": "Comienza Woodstock",
+   "desc": "Cientos de miles de jóvenes se reúnen en una granja de Nueva York para un festival de música, paz y amor.",
+   "category": "Siglo XX",
+   "year": 1969,
+   "month": 8,
+   "day": 15,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "el-primer-mensaje-de-arpanet",
+   "title": "El primer mensaje de ARPANET",
+   "desc": "Una computadora de UCLA envía un mensaje a otra en Stanford. El sistema se cae tras transmitir apenas «LO».",
+   "category": "Siglo XX",
+   "year": 1969,
+   "month": 10,
+   "day": 29,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "el-golpe-de-pinochet",
+   "title": "El golpe de Pinochet",
+   "desc": "Las Fuerzas Armadas chilenas derrocan al presidente Salvador Allende, que muere en el palacio de La Moneda.",
+   "category": "Siglo XX",
+   "year": 1973,
+   "month": 9,
+   "day": 11,
+   "tags": [
+    "politica",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "nixon-renuncia",
+   "title": "Nixon renuncia",
+   "desc": "Acorralado por el escándalo Watergate, Richard Nixon deja la presidencia de EE. UU.",
+   "category": "Siglo XX",
+   "year": 1974,
+   "month": 8,
+   "day": 9,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "la-caida-de-saigon",
+   "title": "La caída de Saigón",
+   "desc": "Las tropas norvietnamitas toman la capital de Vietnam del Sur: termina la Guerra de Vietnam.",
+   "category": "Siglo XX",
+   "year": 1975,
+   "month": 4,
+   "day": 30,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "muere-franco",
+   "title": "Muere Franco",
+   "desc": "Muere el dictador Francisco Franco y comienza la transición española a la democracia.",
+   "category": "Siglo XX",
+   "year": 1975,
+   "month": 11,
+   "day": 20,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "el-concorde-inicia-sus-vuelos-comerciales",
+   "title": "El Concorde inicia sus vuelos comerciales",
+   "desc": "El avión supersónico anglo-francés comienza a llevar pasajeros a más del doble de la velocidad del sonido.",
+   "category": "Siglo XX",
+   "year": 1976,
+   "month": 1,
+   "day": 21,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "el-golpe-de-estado-de-1976",
+   "title": "El golpe de Estado de 1976",
+   "desc": "Una junta militar derroca a María Estela Martínez de Perón e inicia la última dictadura argentina.",
+   "category": "Siglo XX",
+   "year": 1976,
+   "month": 3,
+   "day": 24,
+   "tags": [
+    "politica",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "muere-elvis-presley",
+   "title": "Muere Elvis Presley",
+   "desc": "El «Rey del rock and roll» muere en su mansión de Graceland, en Memphis.",
+   "category": "Siglo XX",
+   "year": 1977,
+   "month": 8,
+   "day": 16,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "argentina-gana-su-primer-mundial",
+   "title": "Argentina gana su primer Mundial",
+   "desc": "En el Monumental, la Selección vence 3 a 1 a Países Bajos en la final.",
+   "category": "Siglo XX",
+   "year": 1978,
+   "month": 6,
+   "day": 25,
+   "tags": [
+    "deportes",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "juan-pablo-ii-es-elegido-papa",
+   "title": "Juan Pablo II es elegido papa",
+   "desc": "El cardenal polaco Karol Wojtyła es el primer papa no italiano en más de cuatro siglos.",
+   "category": "Siglo XX",
+   "year": 1978,
+   "month": 10,
+   "day": 16,
+   "tags": [
+    "religion"
+   ]
+  },
+  {
+   "id": "jomeini-regresa-a-iran",
+   "title": "Jomeini regresa a Irán",
+   "desc": "Tras años de exilio, el ayatolá vuelve a Teherán y la Revolución islámica derroca a la monarquía del sha.",
+   "category": "Siglo XX",
+   "year": 1979,
+   "month": 2,
+   "day": 1,
+   "tags": [
+    "religion",
+    "politica"
+   ]
+  },
+  {
+   "id": "asesinan-a-john-lennon",
+   "title": "Asesinan a John Lennon",
+   "desc": "El exbeatle es asesinado a tiros en la puerta del edificio Dakota, en Nueva York.",
+   "category": "Siglo XX",
+   "year": 1980,
+   "month": 12,
+   "day": 8,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "el-desembarco-en-malvinas",
+   "title": "El desembarco en Malvinas",
+   "desc": "Tropas argentinas desembarcan en las islas: comienza la guerra con el Reino Unido.",
+   "category": "Siglo XX",
+   "year": 1982,
+   "month": 4,
+   "day": 2,
+   "tags": [
+    "guerras",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "vuelve-la-democracia-a-la-argentina",
+   "title": "Vuelve la democracia a la Argentina",
+   "desc": "Raúl Alfonsín asume la presidencia y pone fin a la última dictadura militar.",
+   "category": "Siglo XX",
+   "year": 1983,
+   "month": 12,
+   "day": 10,
+   "tags": [
+    "politica",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "apple-lanza-la-macintosh",
+   "title": "Apple lanza la Macintosh",
+   "desc": "Se pone a la venta la computadora personal con interfaz gráfica y mouse que popularizó esa forma de usar una PC.",
+   "category": "Siglo XX",
+   "year": 1984,
+   "month": 1,
+   "day": 24,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "live-aid",
+   "title": "Live Aid",
+   "desc": "Conciertos simultáneos en Londres y Filadelfia recaudan dinero contra el hambre en Etiopía. Queen se roba el show.",
+   "category": "Siglo XX",
+   "year": 1985,
+   "month": 7,
+   "day": 13,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "explota-el-transbordador-challenger",
+   "title": "Explota el transbordador Challenger",
+   "desc": "La nave estalla poco más de un minuto después del despegue, ante millones de espectadores.",
+   "category": "Siglo XX",
+   "year": 1986,
+   "month": 1,
+   "day": 28,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "espacio",
+    "desastres"
+   ]
+  },
+  {
+   "id": "el-accidente-de-chernobil",
+   "title": "El accidente de Chernóbil",
+   "desc": "Explota un reactor de la central nuclear soviética: es el peor accidente nuclear de la historia.",
+   "category": "Siglo XX",
+   "year": 1986,
+   "month": 4,
+   "day": 26,
+   "tags": [
+    "desastres",
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "la-mano-de-dios-y-el-gol-del-siglo",
+   "title": "La «Mano de Dios» y el gol del siglo",
+   "desc": "En cuartos de final del Mundial de México, Maradona le hace dos goles inolvidables a Inglaterra.",
+   "category": "Siglo XX",
+   "year": 1986,
+   "month": 6,
+   "day": 22,
+   "tags": [
+    "deportes",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "la-masacre-de-tiananmen",
+   "title": "La masacre de Tiananmén",
+   "desc": "El ejército chino reprime las protestas estudiantiles en la plaza de Tiananmén de Pekín.",
+   "category": "Siglo XX",
+   "year": 1989,
+   "month": 6,
+   "day": 4,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "la-caida-del-muro-de-berlin",
+   "title": "La caída del Muro de Berlín",
+   "desc": "Tras un anuncio confuso del gobierno de Alemania Oriental, miles de berlineses cruzan el muro.",
+   "category": "Siglo XX",
+   "year": 1989,
+   "month": 11,
+   "day": 9,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "mandela-sale-de-prision",
+   "title": "Mandela sale de prisión",
+   "desc": "Nelson Mandela queda libre tras 27 años preso por luchar contra el apartheid.",
+   "category": "Siglo XX",
+   "year": 1990,
+   "month": 2,
+   "day": 11,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "se-lanza-el-telescopio-hubble",
+   "title": "Se lanza el telescopio Hubble",
+   "desc": "El transbordador Discovery pone en órbita el telescopio espacial que revolucionará la astronomía.",
+   "category": "Siglo XX",
+   "year": 1990,
+   "month": 4,
+   "day": 24,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "espacio"
+   ]
+  },
+  {
+   "id": "la-world-wide-web-se-hace-publica",
+   "title": "La World Wide Web se hace pública",
+   "desc": "Tim Berners-Lee anuncia en un foro de internet su proyecto de la web e invita a todos a usarlo.",
+   "category": "Siglo XX",
+   "year": 1991,
+   "month": 8,
+   "day": 6,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "se-disuelve-la-union-sovietica",
+   "title": "Se disuelve la Unión Soviética",
+   "desc": "Mijaíl Gorbachov renuncia y la bandera roja se arría en el Kremlin. La URSS deja de existir.",
+   "category": "Siglo XX",
+   "year": 1991,
+   "month": 12,
+   "day": 25,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "el-primer-sms",
+   "title": "El primer SMS",
+   "desc": "Un ingeniero envía desde una computadora a un teléfono móvil el primer mensaje de texto: «Merry Christmas».",
+   "category": "Siglo XX",
+   "year": 1992,
+   "month": 12,
+   "day": 3,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "mandela-asume-la-presidencia",
+   "title": "Mandela asume la presidencia",
+   "desc": "Nelson Mandela jura como el primer presidente negro de Sudáfrica.",
+   "category": "Siglo XX",
+   "year": 1994,
+   "month": 5,
+   "day": 10,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "el-atentado-a-la-amia",
+   "title": "El atentado a la AMIA",
+   "desc": "Un coche bomba destruye la sede de la mutual judía en Buenos Aires y mata a 85 personas.",
+   "category": "Siglo XX",
+   "year": 1994,
+   "month": 7,
+   "day": 18,
+   "tags": [
+    "desastres",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "sale-windows-95",
+   "title": "Sale Windows 95",
+   "desc": "Microsoft lanza el sistema operativo que estrena el botón de «Inicio», con una campaña al ritmo de los Rolling Stones.",
+   "category": "Siglo XX",
+   "year": 1995,
+   "month": 8,
+   "day": 24,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "se-presenta-la-oveja-dolly",
+   "title": "Se presenta la oveja Dolly",
+   "desc": "Científicos escoceses anuncian el primer mamífero clonado a partir de una célula adulta.",
+   "category": "Siglo XX",
+   "year": 1997,
+   "month": 2,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "deep-blue-vence-a-kasparov",
+   "title": "Deep Blue vence a Kaspárov",
+   "desc": "Una computadora de IBM derrota al campeón mundial de ajedrez en un match a seis partidas.",
+   "category": "Siglo XX",
+   "year": 1997,
+   "month": 5,
+   "day": 11,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "deportes"
+   ]
+  },
+  {
+   "id": "se-publica-el-primer-harry-potter",
+   "title": "Se publica el primer Harry Potter",
+   "desc": "Sale en el Reino Unido «Harry Potter y la piedra filosofal», de J. K. Rowling.",
+   "category": "Siglo XX",
+   "year": 1997,
+   "month": 6,
+   "day": 26,
+   "tags": [
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "hong-kong-vuelve-a-china",
+   "title": "Hong Kong vuelve a China",
+   "desc": "El Reino Unido devuelve a China la soberanía de Hong Kong tras más de 150 años.",
+   "category": "Siglo XX",
+   "year": 1997,
+   "month": 7,
+   "day": 1,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "muere-lady-di",
+   "title": "Muere Lady Di",
+   "desc": "Diana de Gales muere en un accidente de auto en un túnel de París mientras huía de los paparazzi.",
+   "category": "Siglo XX",
+   "year": 1997,
+   "month": 8,
+   "day": 31,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "se-funda-google",
+   "title": "Se funda Google",
+   "desc": "Larry Page y Sergey Brin constituyen formalmente la empresa de su buscador.",
+   "category": "Siglo XX",
+   "year": 1998,
+   "month": 9,
+   "day": 4,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "economia"
+   ]
+  },
+  {
+   "id": "nace-wikipedia",
+   "title": "Nace Wikipedia",
+   "desc": "Se lanza la enciclopedia libre que cualquiera puede editar.",
+   "category": "Siglo XXI",
+   "year": 2001,
+   "month": 1,
+   "day": 15,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "los-atentados-del-11-de-septiembre",
+   "title": "Los atentados del 11 de septiembre",
+   "desc": "Dos aviones secuestrados se estrellan contra las Torres Gemelas de Nueva York, otro contra el Pentágono y un cuarto cae en Pensilvania.",
+   "category": "Siglo XXI",
+   "year": 2001,
+   "month": 9,
+   "day": 11,
+   "tags": [
+    "desastres",
+    "politica"
+   ]
+  },
+  {
+   "id": "renuncia-de-la-rua",
+   "title": "Renuncia De la Rúa",
+   "desc": "En medio del estallido social y del corralito, el presidente argentino deja la Casa Rosada en helicóptero.",
+   "category": "Siglo XXI",
+   "year": 2001,
+   "month": 12,
+   "day": 20,
+   "tags": [
+    "politica",
+    "economia",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "empiezan-a-circular-los-billetes-de-euro",
+   "title": "Empiezan a circular los billetes de euro",
+   "desc": "Doce países europeos reemplazan sus monedas nacionales por billetes y monedas de euro.",
+   "category": "Siglo XXI",
+   "year": 2002,
+   "month": 1,
+   "day": 1,
+   "tags": [
+    "economia"
+   ]
+  },
+  {
+   "id": "se-lanza-facebook",
+   "title": "Se lanza Facebook",
+   "desc": "Mark Zuckerberg lanza desde su habitación en Harvard una red social para estudiantes universitarios.",
+   "category": "Siglo XXI",
+   "year": 2004,
+   "month": 2,
+   "day": 4,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "los-atentados-del-11-m-en-madrid",
+   "title": "Los atentados del 11-M en Madrid",
+   "desc": "Bombas en cuatro trenes de cercanías de Madrid matan a casi 200 personas.",
+   "category": "Siglo XXI",
+   "year": 2004,
+   "month": 3,
+   "day": 11,
+   "tags": [
+    "desastres",
+    "politica"
+   ]
+  },
+  {
+   "id": "el-tsunami-del-oceano-indico",
+   "title": "El tsunami del océano Índico",
+   "desc": "Un terremoto frente a Sumatra provoca olas gigantes que matan a más de 200.000 personas en una docena de países.",
+   "category": "Siglo XXI",
+   "year": 2004,
+   "month": 12,
+   "day": 26,
+   "tags": [
+    "desastres"
+   ]
+  },
+  {
+   "id": "el-primer-video-de-youtube",
+   "title": "El primer video de YouTube",
+   "desc": "Uno de los fundadores sube «Me at the zoo», 19 segundos frente a los elefantes de un zoológico.",
+   "category": "Siglo XXI",
+   "year": 2005,
+   "month": 4,
+   "day": 23,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "el-huracan-katrina",
+   "title": "El huracán Katrina",
+   "desc": "El huracán toca tierra en Luisiana e inunda la mayor parte de Nueva Orleans.",
+   "category": "Siglo XXI",
+   "year": 2005,
+   "month": 8,
+   "day": 29,
+   "tags": [
+    "desastres"
+   ]
+  },
+  {
+   "id": "el-primer-tuit",
+   "title": "El primer tuit",
+   "desc": "Jack Dorsey publica «just setting up my twttr».",
+   "category": "Siglo XXI",
+   "year": 2006,
+   "month": 3,
+   "day": 21,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "steve-jobs-presenta-el-iphone",
+   "title": "Steve Jobs presenta el iPhone",
+   "desc": "«Un iPod, un teléfono y un comunicador de internet»: Apple presenta su primer teléfono.",
+   "category": "Siglo XXI",
+   "year": 2007,
+   "month": 1,
+   "day": 9,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "quiebra-lehman-brothers",
+   "title": "Quiebra Lehman Brothers",
+   "desc": "El cuarto mayor banco de inversión de EE. UU. se declara en bancarrota: estalla la crisis financiera global.",
+   "category": "Siglo XXI",
+   "year": 2008,
+   "month": 9,
+   "day": 15,
+   "tags": [
+    "economia"
+   ]
+  },
+  {
+   "id": "nace-bitcoin",
+   "title": "Nace Bitcoin",
+   "desc": "Satoshi Nakamoto mina el «bloque génesis» de la primera criptomoneda.",
+   "category": "Siglo XXI",
+   "year": 2009,
+   "month": 1,
+   "day": 3,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "economia"
+   ]
+  },
+  {
+   "id": "obama-asume-la-presidencia",
+   "title": "Obama asume la presidencia",
+   "desc": "Barack Obama jura como el primer presidente afroamericano de EE. UU.",
+   "category": "Siglo XXI",
+   "year": 2009,
+   "month": 1,
+   "day": 20,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "se-lanza-instagram",
+   "title": "Se lanza Instagram",
+   "desc": "Llega al App Store una app para compartir fotos con filtros. En pocas horas tiene miles de usuarios.",
+   "category": "Siglo XXI",
+   "year": 2010,
+   "month": 10,
+   "day": 6,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "el-terremoto-y-tsunami-de-japon",
+   "title": "El terremoto y tsunami de Japón",
+   "desc": "Un sismo gigantesco y el posterior tsunami devastan el noreste de Japón y provocan el accidente nuclear de Fukushima.",
+   "category": "Siglo XXI",
+   "year": 2011,
+   "month": 3,
+   "day": 11,
+   "tags": [
+    "desastres"
+   ]
+  },
+  {
+   "id": "se-anuncia-el-boson-de-higgs",
+   "title": "Se anuncia el bosón de Higgs",
+   "desc": "El CERN anuncia el hallazgo de la partícula predicha casi cincuenta años antes.",
+   "category": "Siglo XXI",
+   "year": 2012,
+   "month": 7,
+   "day": 4,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "bergoglio-es-elegido-papa",
+   "title": "Bergoglio es elegido papa",
+   "desc": "El arzobispo de Buenos Aires se convierte en Francisco, el primer papa latinoamericano.",
+   "category": "Siglo XXI",
+   "year": 2013,
+   "month": 3,
+   "day": 13,
+   "tags": [
+    "religion",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "se-detectan-ondas-gravitacionales",
+   "title": "Se detectan ondas gravitacionales",
+   "desc": "El observatorio LIGO anuncia la primera detección directa de ondas gravitacionales, predichas por Einstein.",
+   "category": "Siglo XXI",
+   "year": 2016,
+   "month": 2,
+   "day": 11,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "espacio"
+   ]
+  },
+  {
+   "id": "el-referendum-del-brexit",
+   "title": "El referéndum del Brexit",
+   "desc": "Los británicos votan por un estrecho margen abandonar la Unión Europea.",
+   "category": "Siglo XXI",
+   "year": 2016,
+   "month": 6,
+   "day": 23,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "la-primera-foto-de-un-agujero-negro",
+   "title": "La primera foto de un agujero negro",
+   "desc": "El Event Horizon Telescope muestra la imagen del agujero negro del centro de la galaxia M87.",
+   "category": "Siglo XXI",
+   "year": 2019,
+   "month": 4,
+   "day": 10,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "espacio"
+   ]
+  },
+  {
+   "id": "se-incendia-notre-dame",
+   "title": "Se incendia Notre Dame",
+   "desc": "Un incendio destruye la aguja y gran parte del techo de la catedral de París.",
+   "category": "Siglo XXI",
+   "year": 2019,
+   "month": 4,
+   "day": 15,
+   "tags": [
+    "desastres",
+    "arte-y-cultura"
+   ]
+  },
+  {
+   "id": "la-oms-declara-la-pandemia-de-covid-19",
+   "title": "La OMS declara la pandemia de COVID-19",
+   "desc": "La Organización Mundial de la Salud declara pandemia al brote del nuevo coronavirus.",
+   "category": "Siglo XXI",
+   "year": 2020,
+   "month": 3,
+   "day": 11,
+   "tags": [
+    "desastres",
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "muere-diego-maradona",
+   "title": "Muere Diego Maradona",
+   "desc": "El ídolo del fútbol muere en su casa de Tigre. Una multitud lo despide en la Casa Rosada.",
+   "category": "Siglo XXI",
+   "year": 2020,
+   "month": 11,
+   "day": 25,
+   "tags": [
+    "deportes",
+    "argentina"
+   ]
+  },
+  {
+   "id": "perseverance-aterriza-en-marte",
+   "title": "Perseverance aterriza en Marte",
+   "desc": "El róver de la NASA aterriza en el cráter Jezero; lleva consigo el primer helicóptero que volará en otro planeta.",
+   "category": "Siglo XXI",
+   "year": 2021,
+   "month": 2,
+   "day": 18,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "espacio"
+   ]
+  },
+  {
+   "id": "se-lanza-el-telescopio-james-webb",
+   "title": "Se lanza el telescopio James Webb",
+   "desc": "Despega desde la Guayana Francesa el mayor telescopio espacial de la historia.",
+   "category": "Siglo XXI",
+   "year": 2021,
+   "month": 12,
+   "day": 25,
+   "tags": [
+    "ciencia-y-tecnologia",
+    "espacio"
+   ]
+  },
+  {
+   "id": "rusia-invade-ucrania",
+   "title": "Rusia invade Ucrania",
+   "desc": "Las tropas rusas cruzan la frontera e inician una invasión a gran escala de Ucrania.",
+   "category": "Siglo XXI",
+   "year": 2022,
+   "month": 2,
+   "day": 24,
+   "tags": [
+    "guerras"
+   ]
+  },
+  {
+   "id": "muere-la-reina-isabel-ii",
+   "title": "Muere la reina Isabel II",
+   "desc": "Muere en Escocia la monarca británica tras más de setenta años de reinado.",
+   "category": "Siglo XXI",
+   "year": 2022,
+   "month": 9,
+   "day": 8,
+   "tags": [
+    "politica"
+   ]
+  },
+  {
+   "id": "se-lanza-chatgpt",
+   "title": "Se lanza ChatGPT",
+   "desc": "OpenAI abre al público su chatbot de inteligencia artificial, que llega a un millón de usuarios en cinco días.",
+   "category": "Siglo XXI",
+   "year": 2022,
+   "month": 11,
+   "day": 30,
+   "tags": [
+    "ciencia-y-tecnologia"
+   ]
+  },
+  {
+   "id": "argentina-campeon-del-mundo-en-qatar",
+   "title": "Argentina campeón del mundo en Qatar",
+   "desc": "Tras un 3 a 3 épico, la Selección de Messi le gana a Francia por penales.",
+   "category": "Siglo XXI",
+   "year": 2022,
+   "month": 12,
+   "day": 18,
+   "tags": [
+    "deportes",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "muere-el-papa-francisco",
+   "title": "Muere el papa Francisco",
+   "desc": "El primer papa latinoamericano muere en el Vaticano el lunes de Pascua.",
+   "category": "Siglo XXI",
+   "year": 2025,
+   "month": 4,
+   "day": 21,
+   "tags": [
+    "religion",
+    "argentina",
+    "latinoamerica"
+   ]
+  },
+  {
+   "id": "leon-xiv-es-elegido-papa",
+   "title": "León XIV es elegido papa",
+   "desc": "El cardenal Robert Prevost se convierte en el primer papa nacido en Estados Unidos.",
+   "category": "Siglo XXI",
+   "year": 2025,
+   "month": 5,
+   "day": 8,
+   "tags": [
+    "religion"
+   ]
+  }
+ ]
+}
