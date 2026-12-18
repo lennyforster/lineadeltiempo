@@ -1,12 +1,12 @@
 // Flujo de la app: inicio → partida (5 rondas) → resumen.
-import { CONFIG, ERAS } from "./config.js";
-import { Timeline } from "./timeline.js";
-import { sound } from "./audio.js";
-import { loadEvents, getPool, pickEvents } from "./events.js";
-import { scoreGuess, verdict, MAX_ROUND_SCORE } from "./scoring.js";
-import { eventTime, eventSpan, formatEventDate, formatT, formatDistance } from "./time.js";
-import { hashString, todayKey } from "./rng.js";
-import { getStats, recordGame } from "./storage.js";
+import { CONFIG, ERAS } from "./config.js?v=20261218b";
+import { Timeline } from "./timeline.js?v=20261218b";
+import { sound } from "./audio.js?v=20261218b";
+import { loadEvents, getPool, pickEvents } from "./events.js?v=20261218b";
+import { scoreGuess, verdict, MAX_ROUND_SCORE } from "./scoring.js?v=20261218b";
+import { eventTime, eventSpan, formatEventDate, formatT, formatDistance } from "./time.js?v=20261218b";
+import { hashString, todayKey } from "./rng.js?v=20261218b";
+import { getStats, recordGame } from "./storage.js?v=20261218b";
 
 const $ = (id) => document.getElementById(id);
 const CATEGORIES = ["Antigüedad", "Edad Media", "Edad Moderna", "Siglo XIX", "Siglo XX", "Siglo XXI"];

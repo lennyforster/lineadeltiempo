@@ -36,3 +36,7 @@ tools/              fuente de eventos + etiquetas + validador
 `python3 -m http.server` en la carpeta y abrir http://localhost:8000 (no funciona abriendo el archivo directo, por los módulos JS).
 
 Próximas fases: ver [docs/ARQUITECTURA.md](docs/ARQUITECTURA.md).
+
+## Publicar cambios (caché)
+GitHub Pages guarda archivos en caché ~10 min. Los CSS/JS llevan `?v=VERSIÓN`: en cada publicación cambiá la versión en todos lados a la vez:
+`V=nueva; sed -i -E "s/\?v=[0-9a-z]+/?v=$V/g" index.html js/*.js`

@@ -1,8 +1,8 @@
 // Línea de tiempo con zoom y arrastre, dibujada en <canvas>.
 // Tiempo en años astronómicos (ver time.js). Escala: ppy = píxeles por año.
-import { CONFIG, ERAS } from "./config.js";
-import { formatYear, formatT, MONTHS } from "./time.js";
-import { sound } from "./audio.js";
+import { CONFIG, ERAS } from "./config.js?v=20261218b";
+import { formatYear, formatT, MONTHS } from "./time.js?v=20261218b";
+import { sound } from "./audio.js?v=20261218b";
 
 const STEPS = [1000, 500, 100, 50, 10, 5, 1, 1 / 12];
 const MAX_PPY = 3200; // ≈ 265 px por mes
